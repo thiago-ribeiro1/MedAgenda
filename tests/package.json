@@ -1,0 +1,20 @@
+{
+  "name": "medagenda-testes",
+  "version": "1.0.0",
+  "description": "Suite de testes de sistema (caixa-preta) do MedAgenda",
+  "private": true,
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:watch": "jest --runInBand --watch",
+    "test:rel": "jest --runInBand --reporters=default --reporters=jest-junit"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-junit": "^16.0.0",
+    "supertest": "^7.0.0"
+  },
+  "jest-junit": {
+    "outputDirectory": "./relatorios",
+    "outputName": "resultados.xml"
+  }
+}
