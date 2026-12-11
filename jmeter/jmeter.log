@@ -1,0 +1,1956 @@
+2026-12-11 18:17:17,888 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-11 18:17:17,911 INFO o.a.j.JMeter: Loading user properties from: C:\ferramentas\apache-jmeter-5.6.3\bin\user.properties
+2026-12-11 18:17:17,911 INFO o.a.j.JMeter: Loading system properties from: C:\ferramentas\apache-jmeter-5.6.3\bin\system.properties
+2026-12-11 18:17:17,911 INFO o.a.j.JMeter: Setting JMeter property: jmeter=.reportgenerator.overall_granularity=10000
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: java.version=17.0.12
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: os.name=Windows 11
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: os.version=10.0
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: file.encoding=Cp1252
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: Max memory     =4294967296
+2026-12-11 18:17:17,919 INFO o.a.j.JMeter: Available Processors =12
+2026-12-11 18:17:17,928 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-11 18:17:17,928 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-11 18:17:17,928 INFO o.a.j.JMeter: JMeterHome=C:\ferramentas\apache-jmeter-5.6.3
+2026-12-11 18:17:17,928 INFO o.a.j.JMeter: user.dir  =D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter
+2026-12-11 18:17:17,929 INFO o.a.j.JMeter: PWD       =D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter
+2026-12-11 18:17:17,935 INFO o.a.j.JMeter: IP: 192.168.0.4 Name: Thiago FullName: Thiago
+2026-12-11 18:17:17,952 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress'
+2026-12-11 18:17:17,954 INFO o.a.j.s.FileServer: Default base='D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter'
+2026-12-11 18:17:17,955 INFO o.a.j.s.FileServer: Set new base='D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter'
+2026-12-11 18:17:18,147 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-11 18:17:18,173 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-11 18:17:18,176 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-11 18:17:18,180 INFO o.a.j.s.SaveService: Loading file: stress.jmx
+2026-12-11 18:17:18,243 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 18:17:18,243 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 18:17:18,243 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 18:17:18,243 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-11 18:17:18,243 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-11 18:17:18,243 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-11 18:17:18,314 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-11 18:17:18,319 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-11 18:17:18,320 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: resultados\stress.jtl
+2026-12-11 18:17:18,320 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: C:\ferramentas\apache-jmeter-5.6.3\bin\reportgenerator.properties
+2026-12-11 18:17:18,320 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-11 18:17:18,325 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-11 18:17:18,328 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-11 18:17:18,328 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-11 18:17:18,328 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-11 18:17:18,328 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-11 18:17:18,329 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-11 18:17:18,329 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-11 18:17:18,329 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-11 18:17:18,329 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-11 18:17:18,332 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,332 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,332 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,332 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,333 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,333 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,333 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,333 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,334 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,334 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-11 18:17:18,335 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-11 18:17:18,336 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-11 18:17:18,336 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-11 18:17:18,336 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-11 18:17:18,336 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-11 18:17:18,336 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-11 18:17:18,347 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-11 18:17:18,348 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-11 18:17:18,348 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-11 18:17:18,353 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-11 18:17:18,354 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-11 18:17:18,432 INFO o.a.j.JMeter: Running test (1797023838432)
+2026-12-11 18:17:18,447 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Degrau 1 - 50 usuários
+2026-12-11 18:17:18,447 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group Degrau 1 - 50 usuários.
+2026-12-11 18:17:18,448 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 18:17:18,448 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=50 ramp-up=20 delayedStart=false
+2026-12-11 18:17:18,493 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-11 18:17:18,493 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 2 : Degrau 2 - mais 50
+2026-12-11 18:17:18,494 INFO o.a.j.e.StandardJMeterEngine: Starting 50 threads for group Degrau 2 - mais 50.
+2026-12-11 18:17:18,494 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 18:17:18,494 INFO o.a.j.t.ThreadGroup: Starting thread group... number=2 threads=50 ramp-up=20 delayedStart=false
+2026-12-11 18:17:18,533 INFO o.a.j.t.ThreadGroup: Started thread group number 2
+2026-12-11 18:17:18,533 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 3 : Degrau 3 - mais 100
+2026-12-11 18:17:18,533 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Degrau 3 - mais 100.
+2026-12-11 18:17:18,534 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 18:17:18,534 INFO o.a.j.t.ThreadGroup: Starting thread group... number=3 threads=100 ramp-up=20 delayedStart=false
+2026-12-11 18:17:18,577 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-1
+2026-12-11 18:17:18,580 INFO o.a.j.s.FileServer: Stored: usuarios.csv
+2026-12-11 18:17:18,609 INFO o.a.j.t.ThreadGroup: Started thread group number 3
+2026-12-11 18:17:18,609 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 4 : Degrau 4 - mais 200
+2026-12-11 18:17:18,609 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Degrau 4 - mais 200.
+2026-12-11 18:17:18,609 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 18:17:18,609 INFO o.a.j.t.ThreadGroup: Starting thread group... number=4 threads=200 ramp-up=20 delayedStart=false
+2026-12-11 18:17:18,724 INFO o.a.j.t.ThreadGroup: Started thread group number 4
+2026-12-11 18:17:18,724 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 5 : Degrau 5 - mais 200
+2026-12-11 18:17:18,724 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Degrau 5 - mais 200.
+2026-12-11 18:17:18,724 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 18:17:18,724 INFO o.a.j.t.ThreadGroup: Starting thread group... number=5 threads=200 ramp-up=20 delayedStart=false
+2026-12-11 18:17:18,839 INFO o.a.j.t.ThreadGroup: Started thread group number 5
+2026-12-11 18:17:18,839 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 6 : Degrau 6 - mais 200
+2026-12-11 18:17:18,840 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Degrau 6 - mais 200.
+2026-12-11 18:17:18,840 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-11 18:17:18,840 INFO o.a.j.t.ThreadGroup: Starting thread group... number=6 threads=200 ramp-up=20 delayedStart=false
+2026-12-11 18:17:18,900 INFO o.a.j.t.ThreadGroup: Started thread group number 6
+2026-12-11 18:17:18,900 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-11 18:17:18,974 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-2
+2026-12-11 18:17:19,375 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-3
+2026-12-11 18:17:19,774 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-4
+2026-12-11 18:17:20,171 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-5
+2026-12-11 18:17:20,572 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-6
+2026-12-11 18:17:20,574 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = Thiago
+2026-12-11 18:17:20,581 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-11 18:17:20,582 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-11 18:17:20,582 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-11 18:17:20,582 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-11 18:17:20,582 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-11 18:17:20,969 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-7
+2026-12-11 18:17:21,368 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-8
+2026-12-11 18:17:21,767 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-9
+2026-12-11 18:17:22,167 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-10
+2026-12-11 18:17:22,567 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-11
+2026-12-11 18:17:22,966 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-12
+2026-12-11 18:17:23,364 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-13
+2026-12-11 18:17:23,764 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-14
+2026-12-11 18:17:24,164 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-15
+2026-12-11 18:17:24,560 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-16
+2026-12-11 18:17:24,959 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-17
+2026-12-11 18:17:25,361 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-18
+2026-12-11 18:17:25,759 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-19
+2026-12-11 18:17:26,157 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-20
+2026-12-11 18:17:26,554 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-21
+2026-12-11 18:17:26,957 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-22
+2026-12-11 18:17:27,358 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-23
+2026-12-11 18:17:27,753 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-24
+2026-12-11 18:17:28,152 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-25
+2026-12-11 18:17:28,553 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-26
+2026-12-11 18:17:28,952 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-27
+2026-12-11 18:17:29,353 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-28
+2026-12-11 18:17:29,750 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-29
+2026-12-11 18:17:30,089 INFO o.a.j.r.Summariser: summary +     70 in 00:00:12 =    6.0/s Avg:    37 Min:     4 Max:   145 Err:     0 (0.00%) Active: 29 Started: 29 Finished: 0
+2026-12-11 18:17:30,150 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-30
+2026-12-11 18:17:30,549 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-31
+2026-12-11 18:17:30,946 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-32
+2026-12-11 18:17:31,345 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-33
+2026-12-11 18:17:31,747 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-34
+2026-12-11 18:17:32,145 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-35
+2026-12-11 18:17:32,546 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-36
+2026-12-11 18:17:32,944 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-37
+2026-12-11 18:17:33,342 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-38
+2026-12-11 18:17:33,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-39
+2026-12-11 18:17:34,140 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-40
+2026-12-11 18:17:34,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-41
+2026-12-11 18:17:34,940 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-42
+2026-12-11 18:17:35,339 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-43
+2026-12-11 18:17:35,739 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-44
+2026-12-11 18:17:36,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-45
+2026-12-11 18:17:36,539 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-46
+2026-12-11 18:17:36,937 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-47
+2026-12-11 18:17:37,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-48
+2026-12-11 18:17:37,733 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-49
+2026-12-11 18:17:38,132 INFO o.a.j.t.JMeterThread: Thread started: Degrau 1 - 50 usuários 1-50
+2026-12-11 18:18:00,002 INFO o.a.j.r.Summariser: summary +    695 in 00:00:30 =   23.2/s Avg:     9 Min:     3 Max:   134 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 18:18:00,002 INFO o.a.j.r.Summariser: summary =    765 in 00:00:42 =   18.4/s Avg:    12 Min:     3 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:18:30,099 INFO o.a.j.r.Summariser: summary +    747 in 00:00:30 =   24.8/s Avg:     5 Min:     3 Max:    37 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 18:18:30,099 INFO o.a.j.r.Summariser: summary =   1512 in 00:01:12 =   21.1/s Avg:     8 Min:     3 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:19:00,086 INFO o.a.j.r.Summariser: summary +    741 in 00:00:30 =   24.7/s Avg:     5 Min:     3 Max:    19 Err:     0 (0.00%) Active: 50 Started: 50 Finished: 0
+2026-12-11 18:19:00,087 INFO o.a.j.r.Summariser: summary =   2253 in 00:01:42 =   22.2/s Avg:     7 Min:     3 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:19:18,495 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-1
+2026-12-11 18:19:18,895 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-2
+2026-12-11 18:19:19,295 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-3
+2026-12-11 18:19:19,695 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-4
+2026-12-11 18:19:20,095 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-5
+2026-12-11 18:19:20,495 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-6
+2026-12-11 18:19:20,896 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-7
+2026-12-11 18:19:21,295 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-8
+2026-12-11 18:19:21,696 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-9
+2026-12-11 18:19:22,096 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-10
+2026-12-11 18:19:22,495 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-11
+2026-12-11 18:19:22,895 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-12
+2026-12-11 18:19:23,295 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-13
+2026-12-11 18:19:23,695 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-14
+2026-12-11 18:19:24,095 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-15
+2026-12-11 18:19:24,495 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-16
+2026-12-11 18:19:24,898 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-17
+2026-12-11 18:19:25,295 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-18
+2026-12-11 18:19:25,696 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-19
+2026-12-11 18:19:26,098 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-20
+2026-12-11 18:19:26,496 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-21
+2026-12-11 18:19:26,896 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-22
+2026-12-11 18:19:27,297 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-23
+2026-12-11 18:19:27,695 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-24
+2026-12-11 18:19:28,095 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-25
+2026-12-11 18:19:28,494 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-26
+2026-12-11 18:19:28,894 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-27
+2026-12-11 18:19:29,296 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-28
+2026-12-11 18:19:29,695 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-29
+2026-12-11 18:19:30,023 INFO o.a.j.r.Summariser: summary +    811 in 00:00:30 =   27.1/s Avg:    10 Min:     3 Max:   119 Err:     0 (0.00%) Active: 79 Started: 79 Finished: 0
+2026-12-11 18:19:30,023 INFO o.a.j.r.Summariser: summary =   3064 in 00:02:12 =   23.3/s Avg:     8 Min:     3 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:19:30,095 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-30
+2026-12-11 18:19:30,494 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-31
+2026-12-11 18:19:30,894 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-32
+2026-12-11 18:19:31,294 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-33
+2026-12-11 18:19:31,695 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-34
+2026-12-11 18:19:32,095 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-35
+2026-12-11 18:19:32,494 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-36
+2026-12-11 18:19:32,894 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-37
+2026-12-11 18:19:33,295 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-38
+2026-12-11 18:19:33,694 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-39
+2026-12-11 18:19:34,094 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-40
+2026-12-11 18:19:34,495 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-41
+2026-12-11 18:19:34,895 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-42
+2026-12-11 18:19:35,296 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-43
+2026-12-11 18:19:35,694 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-44
+2026-12-11 18:19:36,095 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-45
+2026-12-11 18:19:36,495 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-46
+2026-12-11 18:19:36,895 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-47
+2026-12-11 18:19:37,294 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-48
+2026-12-11 18:19:37,694 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-49
+2026-12-11 18:19:38,094 INFO o.a.j.t.JMeterThread: Thread started: Degrau 2 - mais 50 2-50
+2026-12-11 18:20:00,016 INFO o.a.j.r.Summariser: summary +   1440 in 00:00:30 =   48.0/s Avg:     9 Min:     2 Max:   132 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-11 18:20:00,016 INFO o.a.j.r.Summariser: summary =   4504 in 00:02:42 =   27.9/s Avg:     8 Min:     2 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:20:30,005 INFO o.a.j.r.Summariser: summary +   1509 in 00:00:30 =   50.3/s Avg:     5 Min:     2 Max:    21 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-11 18:20:30,005 INFO o.a.j.r.Summariser: summary =   6013 in 00:03:12 =   31.4/s Avg:     7 Min:     2 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:21:00,034 INFO o.a.j.r.Summariser: summary +   1491 in 00:00:30 =   49.7/s Avg:     5 Min:     2 Max:    21 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-11 18:21:00,035 INFO o.a.j.r.Summariser: summary =   7504 in 00:03:42 =   33.9/s Avg:     7 Min:     2 Max:   145 Err:     0 (0.00%)
+2026-12-11 18:21:18,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-1
+2026-12-11 18:21:18,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-2
+2026-12-11 18:21:18,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-3
+2026-12-11 18:21:19,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-4
+2026-12-11 18:21:19,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-5
+2026-12-11 18:21:19,536 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-6
+2026-12-11 18:21:19,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-7
+2026-12-11 18:21:19,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-8
+2026-12-11 18:21:20,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-9
+2026-12-11 18:21:20,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-10
+2026-12-11 18:21:20,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-11
+2026-12-11 18:21:20,736 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-12
+2026-12-11 18:21:20,936 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-13
+2026-12-11 18:21:21,136 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-14
+2026-12-11 18:21:21,336 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-15
+2026-12-11 18:21:21,536 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-16
+2026-12-11 18:21:21,736 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-17
+2026-12-11 18:21:21,936 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-18
+2026-12-11 18:21:22,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-19
+2026-12-11 18:21:22,336 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-20
+2026-12-11 18:21:22,536 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-21
+2026-12-11 18:21:22,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-22
+2026-12-11 18:21:22,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-23
+2026-12-11 18:21:23,134 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-24
+2026-12-11 18:21:23,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-25
+2026-12-11 18:21:23,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-26
+2026-12-11 18:21:23,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-27
+2026-12-11 18:21:23,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-28
+2026-12-11 18:21:24,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-29
+2026-12-11 18:21:24,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-30
+2026-12-11 18:21:24,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-31
+2026-12-11 18:21:24,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-32
+2026-12-11 18:21:24,934 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-33
+2026-12-11 18:21:25,138 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-34
+2026-12-11 18:21:25,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-35
+2026-12-11 18:21:25,534 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-36
+2026-12-11 18:21:25,736 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-37
+2026-12-11 18:21:25,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-38
+2026-12-11 18:21:26,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-39
+2026-12-11 18:21:26,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-40
+2026-12-11 18:21:26,534 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-41
+2026-12-11 18:21:26,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-42
+2026-12-11 18:21:26,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-43
+2026-12-11 18:21:27,134 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-44
+2026-12-11 18:21:27,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-45
+2026-12-11 18:21:27,534 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-46
+2026-12-11 18:21:27,734 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-47
+2026-12-11 18:21:27,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-48
+2026-12-11 18:21:28,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-49
+2026-12-11 18:21:28,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-50
+2026-12-11 18:21:28,536 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-51
+2026-12-11 18:21:28,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-52
+2026-12-11 18:21:28,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-53
+2026-12-11 18:21:29,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-54
+2026-12-11 18:21:29,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-55
+2026-12-11 18:21:29,534 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-56
+2026-12-11 18:21:29,734 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-57
+2026-12-11 18:21:29,934 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-58
+2026-12-11 18:21:30,006 INFO o.a.j.r.Summariser: summary +   1617 in 00:00:30 =   54.0/s Avg:    15 Min:     2 Max:   219 Err:     0 (0.00%) Active: 158 Started: 158 Finished: 0
+2026-12-11 18:21:30,006 INFO o.a.j.r.Summariser: summary =   9121 in 00:04:12 =   36.3/s Avg:     8 Min:     2 Max:   219 Err:     0 (0.00%)
+2026-12-11 18:21:30,134 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-59
+2026-12-11 18:21:30,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-60
+2026-12-11 18:21:30,534 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-61
+2026-12-11 18:21:30,734 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-62
+2026-12-11 18:21:30,934 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-63
+2026-12-11 18:21:31,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-64
+2026-12-11 18:21:31,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-65
+2026-12-11 18:21:31,534 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-66
+2026-12-11 18:21:31,734 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-67
+2026-12-11 18:21:31,934 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-68
+2026-12-11 18:21:32,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-69
+2026-12-11 18:21:32,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-70
+2026-12-11 18:21:32,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-71
+2026-12-11 18:21:32,734 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-72
+2026-12-11 18:21:32,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-73
+2026-12-11 18:21:33,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-74
+2026-12-11 18:21:33,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-75
+2026-12-11 18:21:33,536 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-76
+2026-12-11 18:21:33,736 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-77
+2026-12-11 18:21:33,936 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-78
+2026-12-11 18:21:34,134 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-79
+2026-12-11 18:21:34,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-80
+2026-12-11 18:21:34,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-81
+2026-12-11 18:21:34,736 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-82
+2026-12-11 18:21:34,936 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-83
+2026-12-11 18:21:35,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-84
+2026-12-11 18:21:35,336 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-85
+2026-12-11 18:21:35,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-86
+2026-12-11 18:21:35,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-87
+2026-12-11 18:21:35,934 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-88
+2026-12-11 18:21:36,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-89
+2026-12-11 18:21:36,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-90
+2026-12-11 18:21:36,536 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-91
+2026-12-11 18:21:36,735 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-92
+2026-12-11 18:21:36,935 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-93
+2026-12-11 18:21:37,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-94
+2026-12-11 18:21:37,335 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-95
+2026-12-11 18:21:37,535 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-96
+2026-12-11 18:21:37,734 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-97
+2026-12-11 18:21:37,934 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-98
+2026-12-11 18:21:38,135 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-99
+2026-12-11 18:21:38,334 INFO o.a.j.t.JMeterThread: Thread started: Degrau 3 - mais 100 3-100
+2026-12-11 18:22:00,011 INFO o.a.j.r.Summariser: summary +   2875 in 00:00:30 =   95.8/s Avg:    15 Min:     2 Max:   257 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-11 18:22:00,011 INFO o.a.j.r.Summariser: summary =  11996 in 00:04:42 =   42.6/s Avg:    10 Min:     2 Max:   257 Err:     0 (0.00%)
+2026-12-11 18:22:30,006 INFO o.a.j.r.Summariser: summary +   2965 in 00:00:30 =   98.8/s Avg:     6 Min:     2 Max:    96 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-11 18:22:30,006 INFO o.a.j.r.Summariser: summary =  14961 in 00:05:12 =   48.0/s Avg:     9 Min:     2 Max:   257 Err:     0 (0.00%)
+2026-12-11 18:23:00,015 INFO o.a.j.r.Summariser: summary +   2979 in 00:00:30 =   99.3/s Avg:     5 Min:     2 Max:    29 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-12-11 18:23:00,015 INFO o.a.j.r.Summariser: summary =  17940 in 00:05:42 =   52.5/s Avg:     8 Min:     2 Max:   257 Err:     0 (0.00%)
+2026-12-11 18:23:18,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-1
+2026-12-11 18:23:18,711 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-2
+2026-12-11 18:23:18,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-3
+2026-12-11 18:23:18,912 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-4
+2026-12-11 18:23:19,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-5
+2026-12-11 18:23:19,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-6
+2026-12-11 18:23:19,212 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-7
+2026-12-11 18:23:19,312 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-8
+2026-12-11 18:23:19,412 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-9
+2026-12-11 18:23:19,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-10
+2026-12-11 18:23:19,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-11
+2026-12-11 18:23:19,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-12
+2026-12-11 18:23:19,812 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-13
+2026-12-11 18:23:19,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-14
+2026-12-11 18:23:20,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-15
+2026-12-11 18:23:20,112 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-16
+2026-12-11 18:23:20,212 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-17
+2026-12-11 18:23:20,312 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-18
+2026-12-11 18:23:20,412 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-19
+2026-12-11 18:23:20,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-20
+2026-12-11 18:23:20,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-21
+2026-12-11 18:23:20,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-22
+2026-12-11 18:23:20,812 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-23
+2026-12-11 18:23:20,912 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-24
+2026-12-11 18:23:21,013 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-25
+2026-12-11 18:23:21,112 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-26
+2026-12-11 18:23:21,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-27
+2026-12-11 18:23:21,310 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-28
+2026-12-11 18:23:21,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-29
+2026-12-11 18:23:21,512 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-30
+2026-12-11 18:23:21,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-31
+2026-12-11 18:23:21,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-32
+2026-12-11 18:23:21,810 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-33
+2026-12-11 18:23:21,910 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-34
+2026-12-11 18:23:22,010 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-35
+2026-12-11 18:23:22,110 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-36
+2026-12-11 18:23:22,210 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-37
+2026-12-11 18:23:22,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-38
+2026-12-11 18:23:22,410 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-39
+2026-12-11 18:23:22,510 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-40
+2026-12-11 18:23:22,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-41
+2026-12-11 18:23:22,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-42
+2026-12-11 18:23:22,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-43
+2026-12-11 18:23:22,912 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-44
+2026-12-11 18:23:23,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-45
+2026-12-11 18:23:23,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-46
+2026-12-11 18:23:23,212 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-47
+2026-12-11 18:23:23,310 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-48
+2026-12-11 18:23:23,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-49
+2026-12-11 18:23:23,510 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-50
+2026-12-11 18:23:23,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-51
+2026-12-11 18:23:23,711 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-52
+2026-12-11 18:23:23,810 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-53
+2026-12-11 18:23:23,912 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-54
+2026-12-11 18:23:24,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-55
+2026-12-11 18:23:24,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-56
+2026-12-11 18:23:24,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-57
+2026-12-11 18:23:24,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-58
+2026-12-11 18:23:24,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-59
+2026-12-11 18:23:24,510 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-60
+2026-12-11 18:23:24,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-61
+2026-12-11 18:23:24,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-62
+2026-12-11 18:23:24,810 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-63
+2026-12-11 18:23:24,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-64
+2026-12-11 18:23:25,010 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-65
+2026-12-11 18:23:25,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-66
+2026-12-11 18:23:25,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-67
+2026-12-11 18:23:25,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-68
+2026-12-11 18:23:25,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-69
+2026-12-11 18:23:25,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-70
+2026-12-11 18:23:25,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-71
+2026-12-11 18:23:25,711 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-72
+2026-12-11 18:23:25,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-73
+2026-12-11 18:23:25,910 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-74
+2026-12-11 18:23:26,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-75
+2026-12-11 18:23:26,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-76
+2026-12-11 18:23:26,210 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-77
+2026-12-11 18:23:26,310 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-78
+2026-12-11 18:23:26,410 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-79
+2026-12-11 18:23:26,510 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-80
+2026-12-11 18:23:26,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-81
+2026-12-11 18:23:26,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-82
+2026-12-11 18:23:26,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-83
+2026-12-11 18:23:26,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-84
+2026-12-11 18:23:27,010 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-85
+2026-12-11 18:23:27,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-86
+2026-12-11 18:23:27,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-87
+2026-12-11 18:23:27,312 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-88
+2026-12-11 18:23:27,412 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-89
+2026-12-11 18:23:27,512 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-90
+2026-12-11 18:23:27,612 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-91
+2026-12-11 18:23:27,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-92
+2026-12-11 18:23:27,810 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-93
+2026-12-11 18:23:27,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-94
+2026-12-11 18:23:28,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-95
+2026-12-11 18:23:28,110 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-96
+2026-12-11 18:23:28,210 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-97
+2026-12-11 18:23:28,312 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-98
+2026-12-11 18:23:28,412 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-99
+2026-12-11 18:23:28,510 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-100
+2026-12-11 18:23:28,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-101
+2026-12-11 18:23:28,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-102
+2026-12-11 18:23:28,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-103
+2026-12-11 18:23:28,910 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-104
+2026-12-11 18:23:29,010 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-105
+2026-12-11 18:23:29,112 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-106
+2026-12-11 18:23:29,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-107
+2026-12-11 18:23:29,310 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-108
+2026-12-11 18:23:29,410 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-109
+2026-12-11 18:23:29,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-110
+2026-12-11 18:23:29,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-111
+2026-12-11 18:23:29,711 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-112
+2026-12-11 18:23:29,812 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-113
+2026-12-11 18:23:29,912 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-114
+2026-12-11 18:23:30,007 INFO o.a.j.r.Summariser: summary +   3116 in 00:00:30 =  103.9/s Avg:    70 Min:     2 Max:   989 Err:     0 (0.00%) Active: 314 Started: 314 Finished: 0
+2026-12-11 18:23:30,008 INFO o.a.j.r.Summariser: summary =  21056 in 00:06:12 =   56.7/s Avg:    17 Min:     2 Max:   989 Err:     0 (0.00%)
+2026-12-11 18:23:30,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-115
+2026-12-11 18:23:30,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-116
+2026-12-11 18:23:30,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-117
+2026-12-11 18:23:30,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-118
+2026-12-11 18:23:30,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-119
+2026-12-11 18:23:30,512 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-120
+2026-12-11 18:23:30,612 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-121
+2026-12-11 18:23:30,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-122
+2026-12-11 18:23:30,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-123
+2026-12-11 18:23:30,912 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-124
+2026-12-11 18:23:31,012 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-125
+2026-12-11 18:23:31,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-126
+2026-12-11 18:23:31,212 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-127
+2026-12-11 18:23:31,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-128
+2026-12-11 18:23:31,410 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-129
+2026-12-11 18:23:31,512 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-130
+2026-12-11 18:23:31,612 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-131
+2026-12-11 18:23:31,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-132
+2026-12-11 18:23:31,812 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-133
+2026-12-11 18:23:31,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-134
+2026-12-11 18:23:32,010 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-135
+2026-12-11 18:23:32,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-136
+2026-12-11 18:23:32,212 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-137
+2026-12-11 18:23:32,310 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-138
+2026-12-11 18:23:32,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-139
+2026-12-11 18:23:32,512 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-140
+2026-12-11 18:23:32,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-141
+2026-12-11 18:23:32,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-142
+2026-12-11 18:23:32,812 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-143
+2026-12-11 18:23:32,910 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-144
+2026-12-11 18:23:33,010 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-145
+2026-12-11 18:23:33,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-146
+2026-12-11 18:23:33,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-147
+2026-12-11 18:23:33,310 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-148
+2026-12-11 18:23:33,410 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-149
+2026-12-11 18:23:33,510 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-150
+2026-12-11 18:23:33,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-151
+2026-12-11 18:23:33,711 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-152
+2026-12-11 18:23:33,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-153
+2026-12-11 18:23:33,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-154
+2026-12-11 18:23:34,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-155
+2026-12-11 18:23:34,110 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-156
+2026-12-11 18:23:34,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-157
+2026-12-11 18:23:34,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-158
+2026-12-11 18:23:34,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-159
+2026-12-11 18:23:34,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-160
+2026-12-11 18:23:34,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-161
+2026-12-11 18:23:34,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-162
+2026-12-11 18:23:34,810 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-163
+2026-12-11 18:23:34,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-164
+2026-12-11 18:23:35,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-165
+2026-12-11 18:23:35,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-166
+2026-12-11 18:23:35,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-167
+2026-12-11 18:23:35,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-168
+2026-12-11 18:23:35,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-169
+2026-12-11 18:23:35,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-170
+2026-12-11 18:23:35,610 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-171
+2026-12-11 18:23:35,710 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-172
+2026-12-11 18:23:35,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-173
+2026-12-11 18:23:35,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-174
+2026-12-11 18:23:36,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-175
+2026-12-11 18:23:36,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-176
+2026-12-11 18:23:36,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-177
+2026-12-11 18:23:36,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-178
+2026-12-11 18:23:36,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-179
+2026-12-11 18:23:36,512 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-180
+2026-12-11 18:23:36,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-181
+2026-12-11 18:23:36,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-182
+2026-12-11 18:23:36,812 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-183
+2026-12-11 18:23:36,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-184
+2026-12-11 18:23:37,012 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-185
+2026-12-11 18:23:37,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-186
+2026-12-11 18:23:37,211 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-187
+2026-12-11 18:23:37,311 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-188
+2026-12-11 18:23:37,412 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-189
+2026-12-11 18:23:37,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-190
+2026-12-11 18:23:37,611 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-191
+2026-12-11 18:23:37,712 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-192
+2026-12-11 18:23:37,811 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-193
+2026-12-11 18:23:37,911 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-194
+2026-12-11 18:23:38,011 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-195
+2026-12-11 18:23:38,111 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-196
+2026-12-11 18:23:38,210 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-197
+2026-12-11 18:23:38,312 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-198
+2026-12-11 18:23:38,411 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-199
+2026-12-11 18:23:38,511 INFO o.a.j.t.JMeterThread: Thread started: Degrau 4 - mais 200 4-200
+2026-12-11 18:24:00,001 INFO o.a.j.r.Summariser: summary +   5339 in 00:00:30 =  178.0/s Avg:   174 Min:     2 Max:  3710 Err:     0 (0.00%) Active: 400 Started: 400 Finished: 0
+2026-12-11 18:24:00,002 INFO o.a.j.r.Summariser: summary =  26395 in 00:06:42 =   65.7/s Avg:    49 Min:     2 Max:  3710 Err:     0 (0.00%)
+2026-12-11 18:24:30,003 INFO o.a.j.r.Summariser: summary +   5969 in 00:00:30 =  199.0/s Avg:    11 Min:     2 Max:   263 Err:     0 (0.00%) Active: 400 Started: 400 Finished: 0
+2026-12-11 18:24:30,003 INFO o.a.j.r.Summariser: summary =  32364 in 00:07:12 =   75.0/s Avg:    42 Min:     2 Max:  3710 Err:     0 (0.00%)
+2026-12-11 18:25:00,000 INFO o.a.j.r.Summariser: summary +   5957 in 00:00:30 =  198.6/s Avg:     8 Min:     2 Max:    71 Err:     0 (0.00%) Active: 400 Started: 400 Finished: 0
+2026-12-11 18:25:00,001 INFO o.a.j.r.Summariser: summary =  38321 in 00:07:42 =   83.0/s Avg:    37 Min:     2 Max:  3710 Err:     0 (0.00%)
+2026-12-11 18:25:18,724 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-1
+2026-12-11 18:25:18,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-2
+2026-12-11 18:25:18,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-3
+2026-12-11 18:25:19,026 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-4
+2026-12-11 18:25:19,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-5
+2026-12-11 18:25:19,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-6
+2026-12-11 18:25:19,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-7
+2026-12-11 18:25:19,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-8
+2026-12-11 18:25:19,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-9
+2026-12-11 18:25:19,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-10
+2026-12-11 18:25:19,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-11
+2026-12-11 18:25:19,824 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-12
+2026-12-11 18:25:19,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-13
+2026-12-11 18:25:20,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-14
+2026-12-11 18:25:20,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-15
+2026-12-11 18:25:20,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-16
+2026-12-11 18:25:20,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-17
+2026-12-11 18:25:20,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-18
+2026-12-11 18:25:20,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-19
+2026-12-11 18:25:20,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-20
+2026-12-11 18:25:20,724 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-21
+2026-12-11 18:25:20,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-22
+2026-12-11 18:25:20,924 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-23
+2026-12-11 18:25:21,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-24
+2026-12-11 18:25:21,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-25
+2026-12-11 18:25:21,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-26
+2026-12-11 18:25:21,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-27
+2026-12-11 18:25:21,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-28
+2026-12-11 18:25:21,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-29
+2026-12-11 18:25:21,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-30
+2026-12-11 18:25:21,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-31
+2026-12-11 18:25:21,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-32
+2026-12-11 18:25:21,924 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-33
+2026-12-11 18:25:22,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-34
+2026-12-11 18:25:22,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-35
+2026-12-11 18:25:22,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-36
+2026-12-11 18:25:22,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-37
+2026-12-11 18:25:22,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-38
+2026-12-11 18:25:22,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-39
+2026-12-11 18:25:22,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-40
+2026-12-11 18:25:22,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-41
+2026-12-11 18:25:22,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-42
+2026-12-11 18:25:22,924 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-43
+2026-12-11 18:25:23,024 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-44
+2026-12-11 18:25:23,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-45
+2026-12-11 18:25:23,224 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-46
+2026-12-11 18:25:23,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-47
+2026-12-11 18:25:23,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-48
+2026-12-11 18:25:23,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-49
+2026-12-11 18:25:23,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-50
+2026-12-11 18:25:23,724 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-51
+2026-12-11 18:25:23,824 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-52
+2026-12-11 18:25:23,924 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-53
+2026-12-11 18:25:24,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-54
+2026-12-11 18:25:24,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-55
+2026-12-11 18:25:24,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-56
+2026-12-11 18:25:24,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-57
+2026-12-11 18:25:24,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-58
+2026-12-11 18:25:24,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-59
+2026-12-11 18:25:24,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-60
+2026-12-11 18:25:24,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-61
+2026-12-11 18:25:24,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-62
+2026-12-11 18:25:24,924 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-63
+2026-12-11 18:25:25,024 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-64
+2026-12-11 18:25:25,126 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-65
+2026-12-11 18:25:25,226 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-66
+2026-12-11 18:25:25,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-67
+2026-12-11 18:25:25,426 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-68
+2026-12-11 18:25:25,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-69
+2026-12-11 18:25:25,626 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-70
+2026-12-11 18:25:25,726 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-71
+2026-12-11 18:25:25,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-72
+2026-12-11 18:25:25,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-73
+2026-12-11 18:25:26,026 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-74
+2026-12-11 18:25:26,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-75
+2026-12-11 18:25:26,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-76
+2026-12-11 18:25:26,326 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-77
+2026-12-11 18:25:26,426 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-78
+2026-12-11 18:25:26,526 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-79
+2026-12-11 18:25:26,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-80
+2026-12-11 18:25:26,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-81
+2026-12-11 18:25:26,826 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-82
+2026-12-11 18:25:26,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-83
+2026-12-11 18:25:27,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-84
+2026-12-11 18:25:27,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-85
+2026-12-11 18:25:27,224 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-86
+2026-12-11 18:25:27,326 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-87
+2026-12-11 18:25:27,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-88
+2026-12-11 18:25:27,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-89
+2026-12-11 18:25:27,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-90
+2026-12-11 18:25:27,726 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-91
+2026-12-11 18:25:27,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-92
+2026-12-11 18:25:27,924 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-93
+2026-12-11 18:25:28,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-94
+2026-12-11 18:25:28,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-95
+2026-12-11 18:25:28,227 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-96
+2026-12-11 18:25:28,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-97
+2026-12-11 18:25:28,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-98
+2026-12-11 18:25:28,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-99
+2026-12-11 18:25:28,626 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-100
+2026-12-11 18:25:28,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-101
+2026-12-11 18:25:28,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-102
+2026-12-11 18:25:28,926 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-103
+2026-12-11 18:25:29,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-104
+2026-12-11 18:25:29,126 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-105
+2026-12-11 18:25:29,226 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-106
+2026-12-11 18:25:29,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-107
+2026-12-11 18:25:29,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-108
+2026-12-11 18:25:29,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-109
+2026-12-11 18:25:29,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-110
+2026-12-11 18:25:29,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-111
+2026-12-11 18:25:29,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-112
+2026-12-11 18:25:29,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-113
+2026-12-11 18:25:30,024 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-114
+2026-12-11 18:25:30,033 INFO o.a.j.r.Summariser: summary +   5817 in 00:00:30 =  193.7/s Avg:   105 Min:     2 Max:  3242 Err:     0 (0.00%) Active: 514 Started: 514 Finished: 0
+2026-12-11 18:25:30,033 INFO o.a.j.r.Summariser: summary =  44138 in 00:08:12 =   89.8/s Avg:    46 Min:     2 Max:  3710 Err:     0 (0.00%)
+2026-12-11 18:25:30,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-115
+2026-12-11 18:25:30,224 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-116
+2026-12-11 18:25:30,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-117
+2026-12-11 18:25:30,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-118
+2026-12-11 18:25:30,526 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-119
+2026-12-11 18:25:30,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-120
+2026-12-11 18:25:30,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-121
+2026-12-11 18:25:30,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-122
+2026-12-11 18:25:30,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-123
+2026-12-11 18:25:31,026 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-124
+2026-12-11 18:25:31,126 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-125
+2026-12-11 18:25:31,226 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-126
+2026-12-11 18:25:31,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-127
+2026-12-11 18:25:31,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-128
+2026-12-11 18:25:31,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-129
+2026-12-11 18:25:31,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-130
+2026-12-11 18:25:31,724 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-131
+2026-12-11 18:25:31,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-132
+2026-12-11 18:25:31,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-133
+2026-12-11 18:25:32,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-134
+2026-12-11 18:25:32,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-135
+2026-12-11 18:25:32,224 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-136
+2026-12-11 18:25:32,326 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-137
+2026-12-11 18:25:32,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-138
+2026-12-11 18:25:32,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-139
+2026-12-11 18:25:32,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-140
+2026-12-11 18:25:32,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-141
+2026-12-11 18:25:32,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-142
+2026-12-11 18:25:32,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-143
+2026-12-11 18:25:33,025 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-144
+2026-12-11 18:25:33,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-145
+2026-12-11 18:25:33,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-146
+2026-12-11 18:25:33,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-147
+2026-12-11 18:25:33,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-148
+2026-12-11 18:25:33,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-149
+2026-12-11 18:25:33,626 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-150
+2026-12-11 18:25:33,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-151
+2026-12-11 18:25:33,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-152
+2026-12-11 18:25:33,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-153
+2026-12-11 18:25:34,026 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-154
+2026-12-11 18:25:34,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-155
+2026-12-11 18:25:34,226 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-156
+2026-12-11 18:25:34,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-157
+2026-12-11 18:25:34,426 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-158
+2026-12-11 18:25:34,526 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-159
+2026-12-11 18:25:34,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-160
+2026-12-11 18:25:34,726 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-161
+2026-12-11 18:25:34,826 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-162
+2026-12-11 18:25:34,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-163
+2026-12-11 18:25:35,026 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-164
+2026-12-11 18:25:35,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-165
+2026-12-11 18:25:35,226 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-166
+2026-12-11 18:25:35,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-167
+2026-12-11 18:25:35,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-168
+2026-12-11 18:25:35,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-169
+2026-12-11 18:25:35,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-170
+2026-12-11 18:25:35,725 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-171
+2026-12-11 18:25:35,824 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-172
+2026-12-11 18:25:35,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-173
+2026-12-11 18:25:36,024 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-174
+2026-12-11 18:25:36,124 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-175
+2026-12-11 18:25:36,224 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-176
+2026-12-11 18:25:36,324 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-177
+2026-12-11 18:25:36,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-178
+2026-12-11 18:25:36,525 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-179
+2026-12-11 18:25:36,624 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-180
+2026-12-11 18:25:36,726 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-181
+2026-12-11 18:25:36,824 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-182
+2026-12-11 18:25:36,926 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-183
+2026-12-11 18:25:37,024 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-184
+2026-12-11 18:25:37,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-185
+2026-12-11 18:25:37,225 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-186
+2026-12-11 18:25:37,325 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-187
+2026-12-11 18:25:37,424 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-188
+2026-12-11 18:25:37,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-189
+2026-12-11 18:25:37,626 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-190
+2026-12-11 18:25:37,726 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-191
+2026-12-11 18:25:37,825 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-192
+2026-12-11 18:25:37,925 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-193
+2026-12-11 18:25:38,024 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-194
+2026-12-11 18:25:38,125 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-195
+2026-12-11 18:25:38,226 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-196
+2026-12-11 18:25:38,326 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-197
+2026-12-11 18:25:38,425 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-198
+2026-12-11 18:25:38,524 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-199
+2026-12-11 18:25:38,625 INFO o.a.j.t.JMeterThread: Thread started: Degrau 5 - mais 200 5-200
+2026-12-11 18:26:00,007 INFO o.a.j.r.Summariser: summary +   6355 in 00:00:30 =  212.0/s Avg:   801 Min:     2 Max: 13713 Err:     0 (0.00%) Active: 600 Started: 600 Finished: 0
+2026-12-11 18:26:00,008 INFO o.a.j.r.Summariser: summary =  50493 in 00:08:42 =   96.8/s Avg:   141 Min:     2 Max: 13713 Err:     0 (0.00%)
+2026-12-11 18:26:30,001 INFO o.a.j.r.Summariser: summary +   8878 in 00:00:30 =  296.0/s Avg:    22 Min:     2 Max:   270 Err:     0 (0.00%) Active: 600 Started: 600 Finished: 0
+2026-12-11 18:26:30,001 INFO o.a.j.r.Summariser: summary =  59371 in 00:09:12 =  107.6/s Avg:   123 Min:     2 Max: 13713 Err:     0 (0.00%)
+2026-12-11 18:27:00,006 INFO o.a.j.r.Summariser: summary +   8937 in 00:00:30 =  297.9/s Avg:    23 Min:     2 Max:   341 Err:     0 (0.00%) Active: 600 Started: 600 Finished: 0
+2026-12-11 18:27:00,006 INFO o.a.j.r.Summariser: summary =  68308 in 00:09:42 =  117.5/s Avg:   110 Min:     2 Max: 13713 Err:     0 (0.00%)
+2026-12-11 18:27:18,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-1
+2026-12-11 18:27:18,940 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-2
+2026-12-11 18:27:19,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-3
+2026-12-11 18:27:19,140 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-4
+2026-12-11 18:27:19,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-5
+2026-12-11 18:27:19,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-6
+2026-12-11 18:27:19,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-7
+2026-12-11 18:27:19,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-8
+2026-12-11 18:27:19,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-9
+2026-12-11 18:27:19,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-10
+2026-12-11 18:27:19,840 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-11
+2026-12-11 18:27:19,940 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-12
+2026-12-11 18:27:20,040 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-13
+2026-12-11 18:27:20,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-14
+2026-12-11 18:27:20,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-15
+2026-12-11 18:27:20,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-16
+2026-12-11 18:27:20,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-17
+2026-12-11 18:27:20,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-18
+2026-12-11 18:27:20,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-19
+2026-12-11 18:27:20,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-20
+2026-12-11 18:27:20,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-21
+2026-12-11 18:27:20,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-22
+2026-12-11 18:27:21,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-23
+2026-12-11 18:27:21,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-24
+2026-12-11 18:27:21,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-25
+2026-12-11 18:27:21,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-26
+2026-12-11 18:27:21,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-27
+2026-12-11 18:27:21,542 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-28
+2026-12-11 18:27:21,642 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-29
+2026-12-11 18:27:21,742 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-30
+2026-12-11 18:27:21,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-31
+2026-12-11 18:27:21,942 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-32
+2026-12-11 18:27:22,040 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-33
+2026-12-11 18:27:22,140 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-34
+2026-12-11 18:27:22,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-35
+2026-12-11 18:27:22,342 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-36
+2026-12-11 18:27:22,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-37
+2026-12-11 18:27:22,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-38
+2026-12-11 18:27:22,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-39
+2026-12-11 18:27:22,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-40
+2026-12-11 18:27:22,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-41
+2026-12-11 18:27:22,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-42
+2026-12-11 18:27:23,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-43
+2026-12-11 18:27:23,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-44
+2026-12-11 18:27:23,242 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-45
+2026-12-11 18:27:23,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-46
+2026-12-11 18:27:23,440 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-47
+2026-12-11 18:27:23,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-48
+2026-12-11 18:27:23,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-49
+2026-12-11 18:27:23,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-50
+2026-12-11 18:27:23,840 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-51
+2026-12-11 18:27:23,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-52
+2026-12-11 18:27:24,042 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-53
+2026-12-11 18:27:24,142 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-54
+2026-12-11 18:27:24,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-55
+2026-12-11 18:27:24,340 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-56
+2026-12-11 18:27:24,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-57
+2026-12-11 18:27:24,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-58
+2026-12-11 18:27:24,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-59
+2026-12-11 18:27:24,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-60
+2026-12-11 18:27:24,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-61
+2026-12-11 18:27:24,940 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-62
+2026-12-11 18:27:25,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-63
+2026-12-11 18:27:25,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-64
+2026-12-11 18:27:25,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-65
+2026-12-11 18:27:25,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-66
+2026-12-11 18:27:25,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-67
+2026-12-11 18:27:25,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-68
+2026-12-11 18:27:25,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-69
+2026-12-11 18:27:25,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-70
+2026-12-11 18:27:25,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-71
+2026-12-11 18:27:25,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-72
+2026-12-11 18:27:26,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-73
+2026-12-11 18:27:26,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-74
+2026-12-11 18:27:26,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-75
+2026-12-11 18:27:26,340 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-76
+2026-12-11 18:27:26,440 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-77
+2026-12-11 18:27:26,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-78
+2026-12-11 18:27:26,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-79
+2026-12-11 18:27:26,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-80
+2026-12-11 18:27:26,840 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-81
+2026-12-11 18:27:26,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-82
+2026-12-11 18:27:27,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-83
+2026-12-11 18:27:27,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-84
+2026-12-11 18:27:27,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-85
+2026-12-11 18:27:27,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-86
+2026-12-11 18:27:27,442 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-87
+2026-12-11 18:27:27,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-88
+2026-12-11 18:27:27,642 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-89
+2026-12-11 18:27:27,742 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-90
+2026-12-11 18:27:27,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-91
+2026-12-11 18:27:27,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-92
+2026-12-11 18:27:28,040 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-93
+2026-12-11 18:27:28,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-94
+2026-12-11 18:27:28,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-95
+2026-12-11 18:27:28,340 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-96
+2026-12-11 18:27:28,440 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-97
+2026-12-11 18:27:28,542 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-98
+2026-12-11 18:27:28,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-99
+2026-12-11 18:27:28,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-100
+2026-12-11 18:27:28,842 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-101
+2026-12-11 18:27:28,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-102
+2026-12-11 18:27:29,040 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-103
+2026-12-11 18:27:29,140 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-104
+2026-12-11 18:27:29,242 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-105
+2026-12-11 18:27:29,340 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-106
+2026-12-11 18:27:29,440 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-107
+2026-12-11 18:27:29,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-108
+2026-12-11 18:27:29,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-109
+2026-12-11 18:27:29,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-110
+2026-12-11 18:27:29,840 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-111
+2026-12-11 18:27:29,942 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-112
+2026-12-11 18:27:30,005 INFO o.a.j.r.Summariser: summary +   8285 in 00:00:30 =  276.2/s Avg:   160 Min:     2 Max:  4694 Err:     0 (0.00%) Active: 712 Started: 712 Finished: 0
+2026-12-11 18:27:30,005 INFO o.a.j.r.Summariser: summary =  76593 in 00:10:12 =  125.2/s Avg:   115 Min:     2 Max: 13713 Err:     0 (0.00%)
+2026-12-11 18:27:30,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-113
+2026-12-11 18:27:30,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-114
+2026-12-11 18:27:30,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-115
+2026-12-11 18:27:30,340 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-116
+2026-12-11 18:27:30,442 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-117
+2026-12-11 18:27:30,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-118
+2026-12-11 18:27:30,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-119
+2026-12-11 18:27:30,742 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-120
+2026-12-11 18:27:30,842 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-121
+2026-12-11 18:27:30,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-122
+2026-12-11 18:27:31,042 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-123
+2026-12-11 18:27:31,140 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-124
+2026-12-11 18:27:31,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-125
+2026-12-11 18:27:31,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-126
+2026-12-11 18:27:31,442 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-127
+2026-12-11 18:27:31,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-128
+2026-12-11 18:27:31,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-129
+2026-12-11 18:27:31,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-130
+2026-12-11 18:27:31,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-131
+2026-12-11 18:27:31,940 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-132
+2026-12-11 18:27:32,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-133
+2026-12-11 18:27:32,140 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-134
+2026-12-11 18:27:32,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-135
+2026-12-11 18:27:32,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-136
+2026-12-11 18:27:32,440 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-137
+2026-12-11 18:27:32,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-138
+2026-12-11 18:27:32,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-139
+2026-12-11 18:27:32,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-140
+2026-12-11 18:27:32,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-141
+2026-12-11 18:27:32,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-142
+2026-12-11 18:27:33,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-143
+2026-12-11 18:27:33,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-144
+2026-12-11 18:27:33,242 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-145
+2026-12-11 18:27:33,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-146
+2026-12-11 18:27:33,442 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-147
+2026-12-11 18:27:33,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-148
+2026-12-11 18:27:33,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-149
+2026-12-11 18:27:33,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-150
+2026-12-11 18:27:33,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-151
+2026-12-11 18:27:33,942 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-152
+2026-12-11 18:27:34,042 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-153
+2026-12-11 18:27:34,142 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-154
+2026-12-11 18:27:34,242 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-155
+2026-12-11 18:27:34,342 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-156
+2026-12-11 18:27:34,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-157
+2026-12-11 18:27:34,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-158
+2026-12-11 18:27:34,642 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-159
+2026-12-11 18:27:34,742 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-160
+2026-12-11 18:27:34,842 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-161
+2026-12-11 18:27:34,942 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-162
+2026-12-11 18:27:35,040 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-163
+2026-12-11 18:27:35,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-164
+2026-12-11 18:27:35,242 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-165
+2026-12-11 18:27:35,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-166
+2026-12-11 18:27:35,442 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-167
+2026-12-11 18:27:35,542 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-168
+2026-12-11 18:27:35,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-169
+2026-12-11 18:27:35,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-170
+2026-12-11 18:27:35,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-171
+2026-12-11 18:27:35,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-172
+2026-12-11 18:27:36,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-173
+2026-12-11 18:27:36,142 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-174
+2026-12-11 18:27:36,240 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-175
+2026-12-11 18:27:36,340 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-176
+2026-12-11 18:27:36,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-177
+2026-12-11 18:27:36,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-178
+2026-12-11 18:27:36,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-179
+2026-12-11 18:27:36,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-180
+2026-12-11 18:27:36,840 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-181
+2026-12-11 18:27:36,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-182
+2026-12-11 18:27:37,042 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-183
+2026-12-11 18:27:37,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-184
+2026-12-11 18:27:37,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-185
+2026-12-11 18:27:37,342 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-186
+2026-12-11 18:27:37,441 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-187
+2026-12-11 18:27:37,541 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-188
+2026-12-11 18:27:37,641 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-189
+2026-12-11 18:27:37,741 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-190
+2026-12-11 18:27:37,841 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-191
+2026-12-11 18:27:37,941 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-192
+2026-12-11 18:27:38,041 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-193
+2026-12-11 18:27:38,141 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-194
+2026-12-11 18:27:38,241 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-195
+2026-12-11 18:27:38,341 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-196
+2026-12-11 18:27:38,440 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-197
+2026-12-11 18:27:38,540 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-198
+2026-12-11 18:27:38,640 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-199
+2026-12-11 18:27:38,740 INFO o.a.j.t.JMeterThread: Thread started: Degrau 6 - mais 200 6-200
+2026-12-11 18:28:00,076 INFO o.a.j.r.Summariser: summary +   7077 in 00:00:30 =  235.3/s Avg:  1110 Min:     8 Max: 18905 Err:     0 (0.00%) Active: 800 Started: 800 Finished: 0
+2026-12-11 18:28:00,077 INFO o.a.j.r.Summariser: summary =  83670 in 00:10:42 =  130.4/s Avg:   199 Min:     2 Max: 18905 Err:     0 (0.00%)
+2026-12-11 18:28:30,027 INFO o.a.j.r.Summariser: summary +   9734 in 00:00:30 =  325.0/s Avg:   625 Min:    23 Max: 19701 Err:     0 (0.00%) Active: 800 Started: 800 Finished: 0
+2026-12-11 18:28:30,027 INFO o.a.j.r.Summariser: summary =  93404 in 00:11:12 =  139.1/s Avg:   244 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:29:00,001 INFO o.a.j.r.Summariser: summary +  10210 in 00:00:30 =  340.6/s Avg:   390 Min:     9 Max:  5156 Err:     0 (0.00%) Active: 800 Started: 800 Finished: 0
+2026-12-11 18:29:00,001 INFO o.a.j.r.Summariser: summary = 103614 in 00:11:42 =  147.7/s Avg:   258 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:29:15,809 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-47
+2026-12-11 18:29:15,882 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-143
+2026-12-11 18:29:15,895 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-135
+2026-12-11 18:29:15,899 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-23
+2026-12-11 18:29:15,933 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-55
+2026-12-11 18:29:15,945 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-58
+2026-12-11 18:29:15,948 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-116
+2026-12-11 18:29:15,952 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-53
+2026-12-11 18:29:15,956 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-55
+2026-12-11 18:29:15,993 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-95
+2026-12-11 18:29:15,995 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-18
+2026-12-11 18:29:15,999 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-20
+2026-12-11 18:29:16,004 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-9
+2026-12-11 18:29:16,020 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-60
+2026-12-11 18:29:16,056 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-5
+2026-12-11 18:29:16,105 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-183
+2026-12-11 18:29:16,151 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-35
+2026-12-11 18:29:16,153 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-4
+2026-12-11 18:29:16,163 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-82
+2026-12-11 18:29:16,174 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-41
+2026-12-11 18:29:16,215 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-40
+2026-12-11 18:29:16,224 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-73
+2026-12-11 18:29:16,226 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-17
+2026-12-11 18:29:16,228 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-18
+2026-12-11 18:29:16,233 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-117
+2026-12-11 18:29:16,290 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-1
+2026-12-11 18:29:16,306 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-93
+2026-12-11 18:29:16,307 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-158
+2026-12-11 18:29:16,315 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-65
+2026-12-11 18:29:16,338 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-6
+2026-12-11 18:29:16,340 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-7
+2026-12-11 18:29:16,341 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-145
+2026-12-11 18:29:16,342 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-21
+2026-12-11 18:29:16,349 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-172
+2026-12-11 18:29:16,349 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-171
+2026-12-11 18:29:16,400 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-25
+2026-12-11 18:29:16,402 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-13
+2026-12-11 18:29:16,404 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-18
+2026-12-11 18:29:16,405 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-59
+2026-12-11 18:29:16,411 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-26
+2026-12-11 18:29:16,420 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-155
+2026-12-11 18:29:16,425 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-46
+2026-12-11 18:29:16,428 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-15
+2026-12-11 18:29:16,459 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-95
+2026-12-11 18:29:16,462 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-19
+2026-12-11 18:29:16,463 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-2
+2026-12-11 18:29:16,464 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-140
+2026-12-11 18:29:16,467 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-163
+2026-12-11 18:29:16,468 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-39
+2026-12-11 18:29:16,475 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-167
+2026-12-11 18:29:16,476 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-87
+2026-12-11 18:29:16,479 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-171
+2026-12-11 18:29:16,479 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-6
+2026-12-11 18:29:16,484 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-80
+2026-12-11 18:29:16,485 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-67
+2026-12-11 18:29:16,488 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-78
+2026-12-11 18:29:16,511 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-147
+2026-12-11 18:29:16,512 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-57
+2026-12-11 18:29:16,520 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-160
+2026-12-11 18:29:16,526 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-190
+2026-12-11 18:29:16,533 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-79
+2026-12-11 18:29:16,540 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-80
+2026-12-11 18:29:16,542 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-50
+2026-12-11 18:29:16,581 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-193
+2026-12-11 18:29:16,588 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-4
+2026-12-11 18:29:16,589 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-181
+2026-12-11 18:29:16,591 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-178
+2026-12-11 18:29:16,593 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-165
+2026-12-11 18:29:16,630 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-134
+2026-12-11 18:29:16,631 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-136
+2026-12-11 18:29:16,645 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-39
+2026-12-11 18:29:16,646 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-43
+2026-12-11 18:29:16,650 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-133
+2026-12-11 18:29:16,652 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-44
+2026-12-11 18:29:16,654 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-112
+2026-12-11 18:29:16,657 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-118
+2026-12-11 18:29:16,660 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-184
+2026-12-11 18:29:16,663 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-174
+2026-12-11 18:29:16,665 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-73
+2026-12-11 18:29:16,665 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-81
+2026-12-11 18:29:16,667 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-45
+2026-12-11 18:29:16,671 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-181
+2026-12-11 18:29:16,672 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-1
+2026-12-11 18:29:16,699 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-39
+2026-12-11 18:29:16,701 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-19
+2026-12-11 18:29:16,702 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-148
+2026-12-11 18:29:16,702 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-53
+2026-12-11 18:29:16,707 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-14
+2026-12-11 18:29:16,760 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-189
+2026-12-11 18:29:16,765 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-59
+2026-12-11 18:29:16,765 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-60
+2026-12-11 18:29:16,766 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-196
+2026-12-11 18:29:16,773 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-179
+2026-12-11 18:29:16,776 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-42
+2026-12-11 18:29:16,776 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-54
+2026-12-11 18:29:16,783 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-47
+2026-12-11 18:29:16,816 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-75
+2026-12-11 18:29:16,817 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-39
+2026-12-11 18:29:16,818 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-128
+2026-12-11 18:29:16,819 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-1
+2026-12-11 18:29:16,826 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-89
+2026-12-11 18:29:16,828 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-86
+2026-12-11 18:29:16,830 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-106
+2026-12-11 18:29:16,836 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-7
+2026-12-11 18:29:16,838 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-182
+2026-12-11 18:29:16,841 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-56
+2026-12-11 18:29:16,843 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-97
+2026-12-11 18:29:16,847 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-10
+2026-12-11 18:29:16,860 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-4
+2026-12-11 18:29:16,873 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-70
+2026-12-11 18:29:16,874 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-76
+2026-12-11 18:29:16,876 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-71
+2026-12-11 18:29:16,879 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-184
+2026-12-11 18:29:16,883 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-132
+2026-12-11 18:29:16,890 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-80
+2026-12-11 18:29:16,915 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-63
+2026-12-11 18:29:16,917 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-13
+2026-12-11 18:29:16,920 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-81
+2026-12-11 18:29:16,926 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-18
+2026-12-11 18:29:16,929 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-22
+2026-12-11 18:29:16,930 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-64
+2026-12-11 18:29:16,933 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-184
+2026-12-11 18:29:16,934 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-110
+2026-12-11 18:29:16,938 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-108
+2026-12-11 18:29:16,940 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-140
+2026-12-11 18:29:16,966 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-187
+2026-12-11 18:29:16,967 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-107
+2026-12-11 18:29:16,969 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-178
+2026-12-11 18:29:16,971 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-135
+2026-12-11 18:29:16,972 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-159
+2026-12-11 18:29:16,973 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-63
+2026-12-11 18:29:16,974 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-25
+2026-12-11 18:29:16,975 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-75
+2026-12-11 18:29:16,979 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-29
+2026-12-11 18:29:16,981 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-61
+2026-12-11 18:29:16,983 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-89
+2026-12-11 18:29:16,989 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-28
+2026-12-11 18:29:16,990 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-66
+2026-12-11 18:29:17,019 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-175
+2026-12-11 18:29:17,020 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-111
+2026-12-11 18:29:17,022 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-41
+2026-12-11 18:29:17,027 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-109
+2026-12-11 18:29:17,028 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-180
+2026-12-11 18:29:17,028 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-98
+2026-12-11 18:29:17,029 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-10
+2026-12-11 18:29:17,030 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-153
+2026-12-11 18:29:17,037 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-111
+2026-12-11 18:29:17,039 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-36
+2026-12-11 18:29:17,041 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-68
+2026-12-11 18:29:17,067 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-182
+2026-12-11 18:29:17,068 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-11
+2026-12-11 18:29:17,073 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-122
+2026-12-11 18:29:17,078 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-136
+2026-12-11 18:29:17,083 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-185
+2026-12-11 18:29:17,122 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-181
+2026-12-11 18:29:17,122 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-92
+2026-12-11 18:29:17,123 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-198
+2026-12-11 18:29:17,125 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-96
+2026-12-11 18:29:17,128 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-78
+2026-12-11 18:29:17,129 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-58
+2026-12-11 18:29:17,129 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-52
+2026-12-11 18:29:17,134 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-129
+2026-12-11 18:29:17,134 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-30
+2026-12-11 18:29:17,138 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-77
+2026-12-11 18:29:17,139 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-38
+2026-12-11 18:29:17,142 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-19
+2026-12-11 18:29:17,161 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-113
+2026-12-11 18:29:17,162 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-113
+2026-12-11 18:29:17,166 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-137
+2026-12-11 18:29:17,170 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-176
+2026-12-11 18:29:17,170 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-177
+2026-12-11 18:29:17,175 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-41
+2026-12-11 18:29:17,177 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-33
+2026-12-11 18:29:17,185 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-42
+2026-12-11 18:29:17,185 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-165
+2026-12-11 18:29:17,186 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-148
+2026-12-11 18:29:17,187 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-34
+2026-12-11 18:29:17,192 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-69
+2026-12-11 18:29:17,196 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-199
+2026-12-11 18:29:17,199 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-108
+2026-12-11 18:29:17,203 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-5
+2026-12-11 18:29:17,235 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-23
+2026-12-11 18:29:17,236 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-84
+2026-12-11 18:29:17,236 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-11
+2026-12-11 18:29:17,243 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-6
+2026-12-11 18:29:17,243 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-38
+2026-12-11 18:29:17,245 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-48
+2026-12-11 18:29:17,246 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-167
+2026-12-11 18:29:17,248 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-132
+2026-12-11 18:29:17,250 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-183
+2026-12-11 18:29:17,251 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-52
+2026-12-11 18:29:17,251 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-94
+2026-12-11 18:29:17,252 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-161
+2026-12-11 18:29:17,253 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-35
+2026-12-11 18:29:17,255 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-158
+2026-12-11 18:29:17,260 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-83
+2026-12-11 18:29:17,262 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-19
+2026-12-11 18:29:17,262 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-88
+2026-12-11 18:29:17,288 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-31
+2026-12-11 18:29:17,291 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-27
+2026-12-11 18:29:17,293 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-78
+2026-12-11 18:29:17,295 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-18
+2026-12-11 18:29:17,296 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-94
+2026-12-11 18:29:17,296 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-133
+2026-12-11 18:29:17,302 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-120
+2026-12-11 18:29:17,303 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-84
+2026-12-11 18:29:17,305 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-102
+2026-12-11 18:29:17,308 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-60
+2026-12-11 18:29:17,316 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-5
+2026-12-11 18:29:17,318 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-16
+2026-12-11 18:29:17,323 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-117
+2026-12-11 18:29:17,325 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-22
+2026-12-11 18:29:17,327 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-51
+2026-12-11 18:29:17,328 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-67
+2026-12-11 18:29:17,328 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-33
+2026-12-11 18:29:17,372 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-91
+2026-12-11 18:29:17,374 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-53
+2026-12-11 18:29:17,376 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-109
+2026-12-11 18:29:17,377 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-40
+2026-12-11 18:29:17,380 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-52
+2026-12-11 18:29:17,384 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-64
+2026-12-11 18:29:17,385 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-68
+2026-12-11 18:29:17,388 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-22
+2026-12-11 18:29:17,388 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-28
+2026-12-11 18:29:17,389 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-17
+2026-12-11 18:29:17,390 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-43
+2026-12-11 18:29:17,393 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-55
+2026-12-11 18:29:17,394 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-75
+2026-12-11 18:29:17,394 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-82
+2026-12-11 18:29:17,399 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-56
+2026-12-11 18:29:17,400 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-180
+2026-12-11 18:29:17,402 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-49
+2026-12-11 18:29:17,404 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-138
+2026-12-11 18:29:17,405 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-21
+2026-12-11 18:29:17,438 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-76
+2026-12-11 18:29:17,443 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-121
+2026-12-11 18:29:17,444 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-44
+2026-12-11 18:29:17,447 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-189
+2026-12-11 18:29:17,448 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-63
+2026-12-11 18:29:17,450 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-115
+2026-12-11 18:29:17,450 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-166
+2026-12-11 18:29:17,466 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-145
+2026-12-11 18:29:17,468 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-195
+2026-12-11 18:29:17,471 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-122
+2026-12-11 18:29:17,473 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-50
+2026-12-11 18:29:17,475 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-72
+2026-12-11 18:29:17,477 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-168
+2026-12-11 18:29:17,477 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-88
+2026-12-11 18:29:17,480 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-44
+2026-12-11 18:29:17,520 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-99
+2026-12-11 18:29:17,523 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-21
+2026-12-11 18:29:17,523 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-20
+2026-12-11 18:29:17,533 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-5
+2026-12-11 18:29:17,539 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-87
+2026-12-11 18:29:17,543 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-4
+2026-12-11 18:29:17,544 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-69
+2026-12-11 18:29:17,544 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-131
+2026-12-11 18:29:17,547 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-3
+2026-12-11 18:29:17,549 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-172
+2026-12-11 18:29:17,549 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-137
+2026-12-11 18:29:17,551 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-83
+2026-12-11 18:29:17,551 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-71
+2026-12-11 18:29:17,552 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-26
+2026-12-11 18:29:17,552 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-4
+2026-12-11 18:29:17,554 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-118
+2026-12-11 18:29:17,555 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-158
+2026-12-11 18:29:17,556 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-107
+2026-12-11 18:29:17,560 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-56
+2026-12-11 18:29:17,562 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-151
+2026-12-11 18:29:17,563 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-104
+2026-12-11 18:29:17,563 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-44
+2026-12-11 18:29:17,569 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-49
+2026-12-11 18:29:17,569 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-165
+2026-12-11 18:29:17,572 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-146
+2026-12-11 18:29:17,574 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-47
+2026-12-11 18:29:17,605 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-69
+2026-12-11 18:29:17,605 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-86
+2026-12-11 18:29:17,606 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-100
+2026-12-11 18:29:17,607 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-119
+2026-12-11 18:29:17,607 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-85
+2026-12-11 18:29:17,613 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-103
+2026-12-11 18:29:17,623 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-25
+2026-12-11 18:29:17,624 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-127
+2026-12-11 18:29:17,627 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-80
+2026-12-11 18:29:17,631 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-72
+2026-12-11 18:29:17,634 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-177
+2026-12-11 18:29:17,636 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-83
+2026-12-11 18:29:17,638 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-187
+2026-12-11 18:29:17,640 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-150
+2026-12-11 18:29:17,641 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-19
+2026-12-11 18:29:17,643 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-130
+2026-12-11 18:29:17,647 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-7
+2026-12-11 18:29:17,652 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-199
+2026-12-11 18:29:17,655 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-54
+2026-12-11 18:29:17,660 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-40
+2026-12-11 18:29:17,662 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-49
+2026-12-11 18:29:17,666 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-17
+2026-12-11 18:29:17,667 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-47
+2026-12-11 18:29:17,667 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-65
+2026-12-11 18:29:17,668 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-24
+2026-12-11 18:29:17,721 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-112
+2026-12-11 18:29:17,722 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-15
+2026-12-11 18:29:17,726 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-97
+2026-12-11 18:29:17,727 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-62
+2026-12-11 18:29:17,728 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-133
+2026-12-11 18:29:17,730 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-26
+2026-12-11 18:29:17,730 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-23
+2026-12-11 18:29:17,731 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-125
+2026-12-11 18:29:17,734 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-126
+2026-12-11 18:29:17,735 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-30
+2026-12-11 18:29:17,736 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-11
+2026-12-11 18:29:17,737 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-92
+2026-12-11 18:29:17,738 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-38
+2026-12-11 18:29:17,746 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-37
+2026-12-11 18:29:17,748 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-75
+2026-12-11 18:29:17,748 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-109
+2026-12-11 18:29:17,749 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-9
+2026-12-11 18:29:17,750 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-26
+2026-12-11 18:29:17,752 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-153
+2026-12-11 18:29:17,753 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-126
+2026-12-11 18:29:17,754 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-157
+2026-12-11 18:29:17,756 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-45
+2026-12-11 18:29:17,757 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-20
+2026-12-11 18:29:17,758 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-172
+2026-12-11 18:29:17,759 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-175
+2026-12-11 18:29:17,762 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-127
+2026-12-11 18:29:17,762 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-119
+2026-12-11 18:29:17,763 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-14
+2026-12-11 18:29:17,763 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-27
+2026-12-11 18:29:17,765 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-170
+2026-12-11 18:29:17,766 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-125
+2026-12-11 18:29:17,806 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-119
+2026-12-11 18:29:17,812 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-62
+2026-12-11 18:29:17,814 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-136
+2026-12-11 18:29:17,818 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-70
+2026-12-11 18:29:17,820 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-45
+2026-12-11 18:29:17,827 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-12
+2026-12-11 18:29:17,827 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-200
+2026-12-11 18:29:17,828 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-91
+2026-12-11 18:29:17,829 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-40
+2026-12-11 18:29:17,831 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-179
+2026-12-11 18:29:17,834 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-74
+2026-12-11 18:29:17,835 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-10
+2026-12-11 18:29:17,838 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-159
+2026-12-11 18:29:17,839 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-191
+2026-12-11 18:29:17,840 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-79
+2026-12-11 18:29:17,841 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-198
+2026-12-11 18:29:17,843 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-96
+2026-12-11 18:29:17,843 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-94
+2026-12-11 18:29:17,844 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-22
+2026-12-11 18:29:17,844 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-45
+2026-12-11 18:29:17,849 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-72
+2026-12-11 18:29:17,849 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-32
+2026-12-11 18:29:17,852 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-100
+2026-12-11 18:29:17,853 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-34
+2026-12-11 18:29:17,854 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-93
+2026-12-11 18:29:17,855 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-123
+2026-12-11 18:29:17,856 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-99
+2026-12-11 18:29:17,857 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-154
+2026-12-11 18:29:17,858 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-90
+2026-12-11 18:29:17,861 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-37
+2026-12-11 18:29:17,862 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-50
+2026-12-11 18:29:17,862 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-30
+2026-12-11 18:29:17,865 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-31
+2026-12-11 18:29:17,865 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-168
+2026-12-11 18:29:17,865 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-128
+2026-12-11 18:29:17,866 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-188
+2026-12-11 18:29:17,867 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-15
+2026-12-11 18:29:17,867 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-106
+2026-12-11 18:29:17,917 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-144
+2026-12-11 18:29:17,918 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-100
+2026-12-11 18:29:17,922 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-114
+2026-12-11 18:29:17,923 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-195
+2026-12-11 18:29:17,923 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-179
+2026-12-11 18:29:17,926 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-94
+2026-12-11 18:29:17,928 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-51
+2026-12-11 18:29:17,930 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-6
+2026-12-11 18:29:17,930 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-143
+2026-12-11 18:29:17,931 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-37
+2026-12-11 18:29:17,931 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-160
+2026-12-11 18:29:17,935 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-124
+2026-12-11 18:29:17,937 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-170
+2026-12-11 18:29:17,937 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-73
+2026-12-11 18:29:17,939 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-146
+2026-12-11 18:29:17,939 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-68
+2026-12-11 18:29:17,941 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-35
+2026-12-11 18:29:17,942 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-34
+2026-12-11 18:29:17,943 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-17
+2026-12-11 18:29:17,945 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-46
+2026-12-11 18:29:17,946 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-176
+2026-12-11 18:29:17,948 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-130
+2026-12-11 18:29:17,950 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-30
+2026-12-11 18:29:17,956 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-107
+2026-12-11 18:29:17,959 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-2
+2026-12-11 18:29:17,960 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-97
+2026-12-11 18:29:17,960 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-26
+2026-12-11 18:29:18,018 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-111
+2026-12-11 18:29:18,019 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-60
+2026-12-11 18:29:18,020 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-152
+2026-12-11 18:29:18,020 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-157
+2026-12-11 18:29:18,022 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-34
+2026-12-11 18:29:18,024 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-196
+2026-12-11 18:29:18,032 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-55
+2026-12-11 18:29:18,032 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-54
+2026-12-11 18:29:18,034 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-24
+2026-12-11 18:29:18,034 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-97
+2026-12-11 18:29:18,036 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-96
+2026-12-11 18:29:18,039 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-37
+2026-12-11 18:29:18,041 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-164
+2026-12-11 18:29:18,043 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-32
+2026-12-11 18:29:18,044 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-61
+2026-12-11 18:29:18,046 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-90
+2026-12-11 18:29:18,047 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-195
+2026-12-11 18:29:18,049 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-74
+2026-12-11 18:29:18,049 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-57
+2026-12-11 18:29:18,051 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-131
+2026-12-11 18:29:18,054 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-168
+2026-12-11 18:29:18,055 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-32
+2026-12-11 18:29:18,058 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-102
+2026-12-11 18:29:18,058 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-140
+2026-12-11 18:29:18,060 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-86
+2026-12-11 18:29:18,061 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-36
+2026-12-11 18:29:18,095 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-120
+2026-12-11 18:29:18,101 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-37
+2026-12-11 18:29:18,110 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-138
+2026-12-11 18:29:18,111 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-39
+2026-12-11 18:29:18,118 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-14
+2026-12-11 18:29:18,120 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-174
+2026-12-11 18:29:18,122 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-84
+2026-12-11 18:29:18,132 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-25
+2026-12-11 18:29:18,134 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-108
+2026-12-11 18:29:18,137 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-33
+2026-12-11 18:29:18,138 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-115
+2026-12-11 18:29:18,143 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-30
+2026-12-11 18:29:18,144 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-21
+2026-12-11 18:29:18,147 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-82
+2026-12-11 18:29:18,152 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-10
+2026-12-11 18:29:18,153 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-199
+2026-12-11 18:29:18,154 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-5
+2026-12-11 18:29:18,155 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-134
+2026-12-11 18:29:18,158 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-3
+2026-12-11 18:29:18,160 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-139
+2026-12-11 18:29:18,161 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-59
+2026-12-11 18:29:18,163 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-43
+2026-12-11 18:29:18,164 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-77
+2026-12-11 18:29:18,166 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-13
+2026-12-11 18:29:18,168 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-142
+2026-12-11 18:29:18,168 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-135
+2026-12-11 18:29:18,171 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-58
+2026-12-11 18:29:18,176 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-115
+2026-12-11 18:29:18,178 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-28
+2026-12-11 18:29:18,178 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-66
+2026-12-11 18:29:18,179 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-20
+2026-12-11 18:29:18,183 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-141
+2026-12-11 18:29:18,186 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-160
+2026-12-11 18:29:18,187 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-12
+2026-12-11 18:29:18,188 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-154
+2026-12-11 18:29:18,190 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-162
+2026-12-11 18:29:18,192 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-169
+2026-12-11 18:29:18,193 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-24
+2026-12-11 18:29:18,194 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-48
+2026-12-11 18:29:18,195 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-36
+2026-12-11 18:29:18,198 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-85
+2026-12-11 18:29:18,200 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-173
+2026-12-11 18:29:18,201 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-196
+2026-12-11 18:29:18,203 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-96
+2026-12-11 18:29:18,206 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-68
+2026-12-11 18:29:18,207 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-65
+2026-12-11 18:29:18,210 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-74
+2026-12-11 18:29:18,211 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-42
+2026-12-11 18:29:18,211 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-156
+2026-12-11 18:29:18,212 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-98
+2026-12-11 18:29:18,213 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-164
+2026-12-11 18:29:18,215 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-186
+2026-12-11 18:29:18,215 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-146
+2026-12-11 18:29:18,316 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-178
+2026-12-11 18:29:18,317 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-114
+2026-12-11 18:29:18,322 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-40
+2026-12-11 18:29:18,324 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-14
+2026-12-11 18:29:18,324 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-129
+2026-12-11 18:29:18,325 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-59
+2026-12-11 18:29:18,328 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-7
+2026-12-11 18:29:18,331 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-88
+2026-12-11 18:29:18,331 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-8
+2026-12-11 18:29:18,333 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-22
+2026-12-11 18:29:18,339 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-182
+2026-12-11 18:29:18,339 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-28
+2026-12-11 18:29:18,340 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-44
+2026-12-11 18:29:18,341 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-38
+2026-12-11 18:29:18,342 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-2
+2026-12-11 18:29:18,344 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-89
+2026-12-11 18:29:18,345 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-197
+2026-12-11 18:29:18,345 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-13
+2026-12-11 18:29:18,346 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-69
+2026-12-11 18:29:18,351 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-150
+2026-12-11 18:29:18,352 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-76
+2026-12-11 18:29:18,353 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-99
+2026-12-11 18:29:18,358 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-191
+2026-12-11 18:29:18,359 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-13
+2026-12-11 18:29:18,360 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-152
+2026-12-11 18:29:18,361 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-142
+2026-12-11 18:29:18,363 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-155
+2026-12-11 18:29:18,364 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-50
+2026-12-11 18:29:18,370 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-48
+2026-12-11 18:29:18,372 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-162
+2026-12-11 18:29:18,375 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-16
+2026-12-11 18:29:18,443 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-6
+2026-12-11 18:29:18,445 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-173
+2026-12-11 18:29:18,447 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-8
+2026-12-11 18:29:18,449 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-163
+2026-12-11 18:29:18,450 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-29
+2026-12-11 18:29:18,452 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-29
+2026-12-11 18:29:18,463 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-152
+2026-12-11 18:29:18,468 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-67
+2026-12-11 18:29:18,469 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-110
+2026-12-11 18:29:18,475 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-11
+2026-12-11 18:29:18,475 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-90
+2026-12-11 18:29:18,479 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-156
+2026-12-11 18:29:18,480 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-121
+2026-12-11 18:29:18,481 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-156
+2026-12-11 18:29:18,484 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-8
+2026-12-11 18:29:18,485 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-31
+2026-12-11 18:29:18,485 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-81
+2026-12-11 18:29:18,487 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-154
+2026-12-11 18:29:18,488 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-87
+2026-12-11 18:29:18,489 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-10
+2026-12-11 18:29:18,490 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-123
+2026-12-11 18:29:18,492 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-200
+2026-12-11 18:29:18,497 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-166
+2026-12-11 18:29:18,498 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-104
+2026-12-11 18:29:18,498 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-131
+2026-12-11 18:29:18,499 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-42
+2026-12-11 18:29:18,500 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-139
+2026-12-11 18:29:18,500 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-27
+2026-12-11 18:29:18,503 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-23
+2026-12-11 18:29:18,503 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-49
+2026-12-11 18:29:18,507 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-147
+2026-12-11 18:29:18,509 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-16
+2026-12-11 18:29:18,509 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-9
+2026-12-11 18:29:18,509 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-151
+2026-12-11 18:29:18,511 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-73
+2026-12-11 18:29:18,511 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-127
+2026-12-11 18:29:18,515 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-70
+2026-12-11 18:29:18,520 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-118
+2026-12-11 18:29:18,521 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-143
+2026-12-11 18:29:18,522 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-177
+2026-12-11 18:29:18,524 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-151
+2026-12-11 18:29:18,525 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-114
+2026-12-11 18:29:18,526 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-8
+2026-12-11 18:29:18,526 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-3
+2026-12-11 18:29:18,527 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-79
+2026-12-11 18:29:18,531 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-124
+2026-12-11 18:29:18,532 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-113
+2026-12-11 18:29:18,589 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-36
+2026-12-11 18:29:18,589 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-36
+2026-12-11 18:29:18,589 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-52
+2026-12-11 18:29:18,591 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-90
+2026-12-11 18:29:18,595 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-74
+2026-12-11 18:29:18,595 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-24
+2026-12-11 18:29:18,597 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-2
+2026-12-11 18:29:18,598 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-47
+2026-12-11 18:29:18,598 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-47
+2026-12-11 18:29:18,601 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-34
+2026-12-11 18:29:18,603 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-92
+2026-12-11 18:29:18,603 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-92
+2026-12-11 18:29:18,604 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-24
+2026-12-11 18:29:18,605 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-155
+2026-12-11 18:29:18,606 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-101
+2026-12-11 18:29:18,607 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-193
+2026-12-11 18:29:18,608 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-153
+2026-12-11 18:29:18,609 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-170
+2026-12-11 18:29:18,612 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-36
+2026-12-11 18:29:18,614 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-1
+2026-12-11 18:29:18,615 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-57
+2026-12-11 18:29:18,617 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-95
+2026-12-11 18:29:18,618 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-95
+2026-12-11 18:29:18,619 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-101
+2026-12-11 18:29:18,621 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-85
+2026-12-11 18:29:18,621 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-85
+2026-12-11 18:29:18,623 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-124
+2026-12-11 18:29:18,624 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-134
+2026-12-11 18:29:18,629 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-41
+2026-12-11 18:29:18,629 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-3
+2026-12-11 18:29:18,629 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-3
+2026-12-11 18:29:18,634 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-50
+2026-12-11 18:29:18,636 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-171
+2026-12-11 18:29:18,640 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-53
+2026-12-11 18:29:18,643 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-169
+2026-12-11 18:29:18,645 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-120
+2026-12-11 18:29:18,647 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-51
+2026-12-11 18:29:18,647 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-51
+2026-12-11 18:29:18,648 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-29
+2026-12-11 18:29:18,649 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-35
+2026-12-11 18:29:18,649 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-35
+2026-12-11 18:29:18,652 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-31
+2026-12-11 18:29:18,652 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-31
+2026-12-11 18:29:18,652 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-105
+2026-12-11 18:29:18,654 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-2
+2026-12-11 18:29:18,657 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-193
+2026-12-11 18:29:18,657 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-161
+2026-12-11 18:29:18,658 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-141
+2026-12-11 18:29:18,698 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-48
+2026-12-11 18:29:18,698 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-48
+2026-12-11 18:29:18,705 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-142
+2026-12-11 18:29:18,705 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-142
+2026-12-11 18:29:18,706 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-150
+2026-12-11 18:29:18,707 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-88
+2026-12-11 18:29:18,708 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-66
+2026-12-11 18:29:18,709 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-27
+2026-12-11 18:29:18,709 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-27
+2026-12-11 18:29:18,713 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-132
+2026-12-11 18:29:18,713 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-132
+2026-12-11 18:29:18,714 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-145
+2026-12-11 18:29:18,719 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-180
+2026-12-11 18:29:18,720 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-64
+2026-12-11 18:29:18,722 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-197
+2026-12-11 18:29:18,725 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-38
+2026-12-11 18:29:18,726 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-27
+2026-12-11 18:29:18,726 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-27
+2026-12-11 18:29:18,729 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-176
+2026-12-11 18:29:18,732 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-35
+2026-12-11 18:29:18,732 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-35
+2026-12-11 18:29:18,732 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-46
+2026-12-11 18:29:18,732 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-46
+2026-12-11 18:29:18,736 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-32
+2026-12-11 18:29:18,736 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-32
+2026-12-11 18:29:18,744 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-191
+2026-12-11 18:29:18,748 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-46
+2026-12-11 18:29:18,748 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-46
+2026-12-11 18:29:18,750 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-112
+2026-12-11 18:29:18,751 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-25
+2026-12-11 18:29:18,751 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-25
+2026-12-11 18:29:18,753 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-128
+2026-12-11 18:29:18,753 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-128
+2026-12-11 18:29:18,754 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-57
+2026-12-11 18:29:18,759 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-166
+2026-12-11 18:29:18,762 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-95
+2026-12-11 18:29:18,763 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-51
+2026-12-11 18:29:18,800 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-89
+2026-12-11 18:29:18,800 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-89
+2026-12-11 18:29:18,801 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-81
+2026-12-11 18:29:18,801 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-81
+2026-12-11 18:29:18,802 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-139
+2026-12-11 18:29:18,802 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-139
+2026-12-11 18:29:18,805 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-93
+2026-12-11 18:29:18,805 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-93
+2026-12-11 18:29:18,806 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-149
+2026-12-11 18:29:18,806 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-149
+2026-12-11 18:29:18,809 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-67
+2026-12-11 18:29:18,809 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-67
+2026-12-11 18:29:18,810 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-185
+2026-12-11 18:29:18,812 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-192
+2026-12-11 18:29:18,813 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-70
+2026-12-11 18:29:18,814 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-28
+2026-12-11 18:29:18,815 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-197
+2026-12-11 18:29:18,815 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-197
+2026-12-11 18:29:18,817 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-20
+2026-12-11 18:29:18,817 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-20
+2026-12-11 18:29:18,818 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-188
+2026-12-11 18:29:18,821 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-66
+2026-12-11 18:29:18,821 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-66
+2026-12-11 18:29:18,822 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-9
+2026-12-11 18:29:18,823 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-78
+2026-12-11 18:29:18,823 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-78
+2026-12-11 18:29:18,825 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-1
+2026-12-11 18:29:18,825 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-1
+2026-12-11 18:29:18,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-130
+2026-12-11 18:29:18,828 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-130
+2026-12-11 18:29:18,829 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-48
+2026-12-11 18:29:18,829 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-175
+2026-12-11 18:29:18,830 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-175
+2026-12-11 18:29:18,832 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-189
+2026-12-11 18:29:18,837 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-79
+2026-12-11 18:29:18,837 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-79
+2026-12-11 18:29:18,844 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-198
+2026-12-11 18:29:18,844 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-198
+2026-12-11 18:29:18,848 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-29
+2026-12-11 18:29:18,848 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-29
+2026-12-11 18:29:18,849 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-147
+2026-12-11 18:29:18,849 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-147
+2026-12-11 18:29:18,850 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-183
+2026-12-11 18:29:18,850 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-183
+2026-12-11 18:29:18,850 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-83
+2026-12-11 18:29:18,850 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-83
+2026-12-11 18:29:18,860 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-157
+2026-12-11 18:29:18,862 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-43
+2026-12-11 18:29:18,862 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-43
+2026-12-11 18:29:18,864 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-159
+2026-12-11 18:29:18,866 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-33
+2026-12-11 18:29:18,866 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-33
+2026-12-11 18:29:18,867 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-72
+2026-12-11 18:29:18,867 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-72
+2026-12-11 18:29:18,873 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-56
+2026-12-11 18:29:18,873 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-56
+2026-12-11 18:29:18,874 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-105
+2026-12-11 18:29:18,874 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-105
+2026-12-11 18:29:18,875 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-11
+2026-12-11 18:29:18,875 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-11
+2026-12-11 18:29:18,877 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-77
+2026-12-11 18:29:18,877 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-77
+2026-12-11 18:29:18,906 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-200
+2026-12-11 18:29:18,906 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-200
+2026-12-11 18:29:18,907 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-194
+2026-12-11 18:29:18,907 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-194
+2026-12-11 18:29:18,909 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-33
+2026-12-11 18:29:18,909 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-33
+2026-12-11 18:29:18,912 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-186
+2026-12-11 18:29:18,912 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-186
+2026-12-11 18:29:18,913 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-31
+2026-12-11 18:29:18,913 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-31
+2026-12-11 18:29:18,913 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-123
+2026-12-11 18:29:18,913 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-123
+2026-12-11 18:29:18,916 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-116
+2026-12-11 18:29:18,916 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-116
+2026-12-11 18:29:18,916 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-46
+2026-12-11 18:29:18,916 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-46
+2026-12-11 18:29:18,918 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-92
+2026-12-11 18:29:18,918 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-92
+2026-12-11 18:29:18,919 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-76
+2026-12-11 18:29:18,919 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-76
+2026-12-11 18:29:18,919 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-23
+2026-12-11 18:29:18,919 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-23
+2026-12-11 18:29:18,922 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-14
+2026-12-11 18:29:18,922 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-14
+2026-12-11 18:29:18,923 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-148
+2026-12-11 18:29:18,923 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-148
+2026-12-11 18:29:18,924 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-141
+2026-12-11 18:29:18,924 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-141
+2026-12-11 18:29:18,925 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-167
+2026-12-11 18:29:18,925 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-167
+2026-12-11 18:29:18,926 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-32
+2026-12-11 18:29:18,926 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-32
+2026-12-11 18:29:18,926 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-71
+2026-12-11 18:29:18,927 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-71
+2026-12-11 18:29:18,927 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-93
+2026-12-11 18:29:18,927 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-93
+2026-12-11 18:29:18,930 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-186
+2026-12-11 18:29:18,931 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-186
+2026-12-11 18:29:18,931 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-169
+2026-12-11 18:29:18,931 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-169
+2026-12-11 18:29:18,934 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-129
+2026-12-11 18:29:18,934 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-129
+2026-12-11 18:29:18,935 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-43
+2026-12-11 18:29:18,935 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-43
+2026-12-11 18:29:18,939 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-49
+2026-12-11 18:29:18,939 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-49
+2026-12-11 18:29:18,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-192
+2026-12-11 18:29:18,940 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-192
+2026-12-11 18:29:18,940 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-99
+2026-12-11 18:29:18,940 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-99
+2026-12-11 18:29:18,942 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-54
+2026-12-11 18:29:18,942 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-54
+2026-12-11 18:29:18,944 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-12
+2026-12-11 18:29:18,945 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-12
+2026-12-11 18:29:18,962 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-62
+2026-12-11 18:29:18,962 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-62
+2026-12-11 18:29:18,965 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-91
+2026-12-11 18:29:18,965 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-91
+2026-12-11 18:29:18,966 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-110
+2026-12-11 18:29:18,966 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-110
+2026-12-11 18:29:18,968 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-144
+2026-12-11 18:29:18,968 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-144
+2026-12-11 18:29:18,969 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-62
+2026-12-11 18:29:18,969 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-62
+2026-12-11 18:29:18,973 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-125
+2026-12-11 18:29:18,973 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-125
+2026-12-11 18:29:18,974 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-15
+2026-12-11 18:29:18,974 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-15
+2026-12-11 18:29:18,976 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-164
+2026-12-11 18:29:18,976 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-164
+2026-12-11 18:29:18,977 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-3
+2026-12-11 18:29:18,977 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-3
+2026-12-11 18:29:18,991 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-137
+2026-12-11 18:29:18,991 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-137
+2026-12-11 18:29:18,991 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-64
+2026-12-11 18:29:18,991 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-64
+2026-12-11 18:29:18,993 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-65
+2026-12-11 18:29:18,993 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-65
+2026-12-11 18:29:18,994 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-162
+2026-12-11 18:29:18,994 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-162
+2026-12-11 18:29:18,994 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-16
+2026-12-11 18:29:18,995 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-16
+2026-12-11 18:29:18,996 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-103
+2026-12-11 18:29:18,996 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-103
+2026-12-11 18:29:18,998 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-190
+2026-12-11 18:29:18,998 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-190
+2026-12-11 18:29:19,002 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-102
+2026-12-11 18:29:19,002 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-102
+2026-12-11 18:29:19,004 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-121
+2026-12-11 18:29:19,004 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-121
+2026-12-11 18:29:19,006 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-104
+2026-12-11 18:29:19,006 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-104
+2026-12-11 18:29:19,009 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-105
+2026-12-11 18:29:19,009 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-105
+2026-12-11 18:29:19,012 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-77
+2026-12-11 18:29:19,012 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-77
+2026-12-11 18:29:19,013 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-84
+2026-12-11 18:29:19,013 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-84
+2026-12-11 18:29:19,016 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-61
+2026-12-11 18:29:19,016 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-61
+2026-12-11 18:29:19,026 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-45
+2026-12-11 18:29:19,026 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-45
+2026-12-11 18:29:19,029 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-187
+2026-12-11 18:29:19,030 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-187
+2026-12-11 18:29:19,031 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-12
+2026-12-11 18:29:19,031 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-12
+2026-12-11 18:29:19,034 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-174
+2026-12-11 18:29:19,034 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-174
+2026-12-11 18:29:19,037 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-126
+2026-12-11 18:29:19,037 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-126
+2026-12-11 18:29:19,039 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-12
+2026-12-11 18:29:19,039 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-12
+2026-12-11 18:29:19,040 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-117
+2026-12-11 18:29:19,040 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-117
+2026-12-11 18:29:19,043 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-122
+2026-12-11 18:29:19,043 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-122
+2026-12-11 18:29:19,044 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-21
+2026-12-11 18:29:19,044 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-21
+2026-12-11 18:29:19,044 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-100
+2026-12-11 18:29:19,044 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-100
+2026-12-11 18:29:19,045 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 2 - mais 50 2-9
+2026-12-11 18:29:19,045 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 2 - mais 50 2-9
+2026-12-11 18:29:19,046 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-63
+2026-12-11 18:29:19,046 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-63
+2026-12-11 18:29:19,047 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-71
+2026-12-11 18:29:19,047 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-71
+2026-12-11 18:29:19,049 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-188
+2026-12-11 18:29:19,049 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-188
+2026-12-11 18:29:19,051 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-185
+2026-12-11 18:29:19,051 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-185
+2026-12-11 18:29:19,052 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-16
+2026-12-11 18:29:19,053 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-16
+2026-12-11 18:29:19,056 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-194
+2026-12-11 18:29:19,057 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-194
+2026-12-11 18:29:19,057 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-149
+2026-12-11 18:29:19,057 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-149
+2026-12-11 18:29:19,057 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-161
+2026-12-11 18:29:19,058 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-161
+2026-12-11 18:29:19,072 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-194
+2026-12-11 18:29:19,072 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-194
+2026-12-11 18:29:19,072 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-163
+2026-12-11 18:29:19,072 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-163
+2026-12-11 18:29:19,073 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-173
+2026-12-11 18:29:19,073 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-173
+2026-12-11 18:29:19,074 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-91
+2026-12-11 18:29:19,074 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-91
+2026-12-11 18:29:19,076 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-86
+2026-12-11 18:29:19,076 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-86
+2026-12-11 18:29:19,078 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-58
+2026-12-11 18:29:19,078 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-58
+2026-12-11 18:29:19,078 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-144
+2026-12-11 18:29:19,079 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-144
+2026-12-11 18:29:19,079 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-17
+2026-12-11 18:29:19,079 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-17
+2026-12-11 18:29:19,086 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-192
+2026-12-11 18:29:19,086 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-192
+2026-12-11 18:29:19,088 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 3 - mais 100 3-98
+2026-12-11 18:29:19,088 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 3 - mais 100 3-98
+2026-12-11 18:29:19,089 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-61
+2026-12-11 18:29:19,089 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-61
+2026-12-11 18:29:19,089 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-103
+2026-12-11 18:29:19,089 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-103
+2026-12-11 18:29:19,091 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-149
+2026-12-11 18:29:19,091 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-149
+2026-12-11 18:29:19,092 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-101
+2026-12-11 18:29:19,092 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-101
+2026-12-11 18:29:19,094 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-41
+2026-12-11 18:29:19,094 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-41
+2026-12-11 18:29:19,095 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-190
+2026-12-11 18:29:19,095 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-190
+2026-12-11 18:29:19,096 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-82
+2026-12-11 18:29:19,096 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-82
+2026-12-11 18:29:19,098 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-85
+2026-12-11 18:29:19,098 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-85
+2026-12-11 18:29:19,119 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-7
+2026-12-11 18:29:19,119 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-7
+2026-12-11 18:29:19,120 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-98
+2026-12-11 18:29:19,120 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-98
+2026-12-11 18:29:19,130 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-87
+2026-12-11 18:29:19,130 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-87
+2026-12-11 18:29:19,135 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-8
+2026-12-11 18:29:19,135 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-8
+2026-12-11 18:29:19,136 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-15
+2026-12-11 18:29:19,136 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-15
+2026-12-11 18:29:19,137 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 4 - mais 200 4-106
+2026-12-11 18:29:19,137 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 4 - mais 200 4-106
+2026-12-11 18:29:19,137 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-116
+2026-12-11 18:29:19,137 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-116
+2026-12-11 18:29:19,138 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 6 - mais 200 6-42
+2026-12-11 18:29:19,138 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 6 - mais 200 6-42
+2026-12-11 18:29:19,140 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 5 - mais 200 5-138
+2026-12-11 18:29:19,140 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 5 - mais 200 5-138
+2026-12-11 18:29:30,042 INFO o.a.j.r.Summariser: summary +   7025 in 00:00:30 =  233.8/s Avg:   239 Min:     3 Max:  1115 Err:     0 (0.00%) Active: 50 Started: 800 Finished: 750
+2026-12-11 18:29:30,043 INFO o.a.j.r.Summariser: summary = 110639 in 00:12:12 =  151.2/s Avg:   257 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:30:00,134 INFO o.a.j.r.Summariser: summary +    741 in 00:00:30 =   24.6/s Avg:     5 Min:     3 Max:    15 Err:     0 (0.00%) Active: 50 Started: 800 Finished: 750
+2026-12-11 18:30:00,134 INFO o.a.j.r.Summariser: summary = 111380 in 00:12:42 =  146.2/s Avg:   255 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:30:30,002 INFO o.a.j.r.Summariser: summary +    742 in 00:00:30 =   24.8/s Avg:     5 Min:     3 Max:    17 Err:     0 (0.00%) Active: 50 Started: 800 Finished: 750
+2026-12-11 18:30:30,002 INFO o.a.j.r.Summariser: summary = 112122 in 00:13:12 =  141.6/s Avg:   254 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:31:00,011 INFO o.a.j.r.Summariser: summary +    753 in 00:00:30 =   25.1/s Avg:     5 Min:     3 Max:    20 Err:     0 (0.00%) Active: 50 Started: 800 Finished: 750
+2026-12-11 18:31:00,011 INFO o.a.j.r.Summariser: summary = 112875 in 00:13:42 =  137.4/s Avg:   252 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:31:30,006 INFO o.a.j.r.Summariser: summary +    756 in 00:00:30 =   25.2/s Avg:     5 Min:     3 Max:    14 Err:     0 (0.00%) Active: 50 Started: 800 Finished: 750
+2026-12-11 18:31:30,007 INFO o.a.j.r.Summariser: summary = 113631 in 00:14:12 =  133.4/s Avg:   250 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:32:00,010 INFO o.a.j.r.Summariser: summary +    752 in 00:00:30 =   25.1/s Avg:     5 Min:     2 Max:    14 Err:     0 (0.00%) Active: 50 Started: 800 Finished: 750
+2026-12-11 18:32:00,010 INFO o.a.j.r.Summariser: summary = 114383 in 00:14:42 =  129.7/s Avg:   249 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:32:16,320 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-2
+2026-12-11 18:32:16,545 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-35
+2026-12-11 18:32:16,553 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-34
+2026-12-11 18:32:16,572 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-43
+2026-12-11 18:32:16,608 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-13
+2026-12-11 18:32:16,798 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-10
+2026-12-11 18:32:16,812 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-40
+2026-12-11 18:32:16,824 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-33
+2026-12-11 18:32:16,870 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-22
+2026-12-11 18:32:16,893 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-7
+2026-12-11 18:32:16,952 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-11
+2026-12-11 18:32:16,972 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-47
+2026-12-11 18:32:16,984 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-42
+2026-12-11 18:32:17,052 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-46
+2026-12-11 18:32:17,068 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-39
+2026-12-11 18:32:17,086 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-15
+2026-12-11 18:32:17,160 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-21
+2026-12-11 18:32:17,165 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-23
+2026-12-11 18:32:17,267 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-30
+2026-12-11 18:32:17,301 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-32
+2026-12-11 18:32:17,352 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-44
+2026-12-11 18:32:17,409 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-16
+2026-12-11 18:32:17,412 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-31
+2026-12-11 18:32:17,521 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-41
+2026-12-11 18:32:17,571 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-18
+2026-12-11 18:32:17,655 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-20
+2026-12-11 18:32:17,693 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-1
+2026-12-11 18:32:17,730 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-8
+2026-12-11 18:32:17,788 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-48
+2026-12-11 18:32:17,834 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-38
+2026-12-11 18:32:17,856 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-9
+2026-12-11 18:32:17,861 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-4
+2026-12-11 18:32:17,881 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-25
+2026-12-11 18:32:17,896 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-3
+2026-12-11 18:32:17,902 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-28
+2026-12-11 18:32:17,931 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-24
+2026-12-11 18:32:17,958 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-12
+2026-12-11 18:32:18,036 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-19
+2026-12-11 18:32:18,047 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-17
+2026-12-11 18:32:18,107 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-27
+2026-12-11 18:32:18,141 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-45
+2026-12-11 18:32:18,182 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-14
+2026-12-11 18:32:18,188 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-5
+2026-12-11 18:32:18,275 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-29
+2026-12-11 18:32:18,278 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-6
+2026-12-11 18:32:18,317 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-50
+2026-12-11 18:32:18,324 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-36
+2026-12-11 18:32:18,405 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-37
+2026-12-11 18:32:18,416 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-49
+2026-12-11 18:32:18,481 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Degrau 1 - 50 usuários 1-26
+2026-12-11 18:32:18,481 INFO o.a.j.t.JMeterThread: Thread finished: Degrau 1 - 50 usuários 1-26
+2026-12-11 18:32:18,482 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-11 18:32:18,482 INFO o.a.j.s.FileServer: Close: usuarios.csv
+2026-12-11 18:32:18,482 INFO o.a.j.r.Summariser: summary +    461 in 00:00:18 =   25.0/s Avg:     5 Min:     2 Max:    20 Err:     0 (0.00%) Active: 0 Started: 800 Finished: 800
+2026-12-11 18:32:18,482 INFO o.a.j.r.Summariser: summary = 114844 in 00:15:00 =  127.6/s Avg:   248 Min:     2 Max: 19701 Err:     0 (0.00%)
+2026-12-11 18:32:18,483 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-11 18:32:18,483 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-11 18:32:18,493 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-11 18:32:20,318 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-11 18:32:20,318 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-11 18:32:20,320 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-11 18:32:20,320 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-11 18:32:20,338 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-11 18:32:20,340 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-11 18:32:20,340 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-11 18:32:20,340 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-11 18:32:21,019 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-11 18:32:21,023 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-11 18:32:21,023 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-11 18:32:21,023 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-11 18:32:21,679 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-11 18:32:21,681 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 803908 samples
+2026-12-11 18:32:21,681 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-11 18:32:21,681 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-11 18:32:21,681 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-11 18:32:21,683 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-11 18:32:21,683 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-11 18:32:21,683 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-11 18:32:21,689 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-11 18:32:21,694 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-11 18:32:21,694 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-11 18:32:21,694 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-11 18:32:21,694 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 1722660 samples
+2026-12-11 18:32:21,694 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 344532 samples
+2026-12-11 18:32:21,694 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 114844 samples
+2026-12-11 18:32:21,695 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 114844 samples produced in 3s 182 ms on channel 0
+2026-12-11 18:32:21,695 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-11 18:32:21,779 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-12-11 18:32:21,779 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-11 18:32:21,779 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-11 18:32:21,780 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-11 18:32:21,780 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress\statistics.json
+2026-12-11 18:32:21,809 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-11 18:32:21,811 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress
+2026-12-11 18:32:21,922 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress, creating folder structure
+2026-12-11 18:32:21,924 INFO o.a.j.r.d.TemplateVisitor: Copying folder from 'C:\ferramentas\apache-jmeter-5.6.3\bin\report-template' to 'D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress', got message: D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress, found non empty folder with following content [D:\Thiago\Facisa\2026.2\Testes\Entrega 1\Git\MedAgenda\jmeter\relatorios\stress\statistics.json], will be ignored
+2026-12-11 18:32:22,170 INFO o.a.j.JMeter: Dashboard generated
